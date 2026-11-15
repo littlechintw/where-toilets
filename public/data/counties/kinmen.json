@@ -1,5 +1,27 @@
 [
   {
+    "id": "W040000019",
+    "name_zh": "金寧鄉公所男廁",
+    "name_en": "",
+    "address_zh": "金門縣金寧鄉盤山村仁愛新村1號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "盤山村",
+    "latitude": 24.45087159,
+    "longitude": 118.3347768,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "民眾洽公場所",
+    "has_diaper": false,
+    "administration": "金寧鄉公所",
+    "manager": "金寧鄉公所",
+    "last_updated": "2026-11-15"
+  },
+  {
     "id": "W040000031",
     "name_zh": "金寧鄉公所女廁",
     "name_en": "",
@@ -19,7 +41,7 @@
     "has_diaper": false,
     "administration": "金寧鄉公所",
     "manager": "金寧鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000039",
@@ -41,7 +63,29 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W040000001",
+    "name_zh": "國家公園大門左側男廁",
+    "name_en": "",
+    "address_zh": "金門縣金寧鄉后盤村伯玉路二段",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "后盤村",
+    "latitude": 24.44385638,
+    "longitude": 118.35353242,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000028",
@@ -63,7 +107,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000049",
@@ -85,7 +129,7 @@
     "has_diaper": false,
     "administration": "康達盛通生活事業股份有限公司金門分公司",
     "manager": "康達盛通生活事業股份有限公司金門店安全課",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000050",
@@ -107,7 +151,7 @@
     "has_diaper": false,
     "administration": "康達盛通生活事業股份有限公司金門分公司",
     "manager": "康達盛通生活事業股份有限公司金門店安全課",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000051",
@@ -129,7 +173,7 @@
     "has_diaper": true,
     "administration": "康達盛通生活事業股份有限公司金門分公司",
     "manager": "康達盛通生活事業股份有限公司安全課",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000044",
@@ -151,7 +195,7 @@
     "has_diaper": false,
     "administration": "金民股份有限公司",
     "manager": "金民股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000043",
@@ -173,7 +217,29 @@
     "has_diaper": false,
     "administration": "金民股份有限公司",
     "manager": "金民股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W040000013",
+    "name_zh": "金民加油站男廁",
+    "name_en": "",
+    "address_zh": "金門縣金寧鄉榜林村伯玉路二段161號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "榜林村",
+    "latitude": 24.43921078,
+    "longitude": 118.33430635,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "金民股份有限公司",
+    "manager": "金民股份有限公司",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000092",
@@ -195,7 +261,29 @@
     "has_diaper": false,
     "administration": "統精股份有限公司",
     "manager": "統精股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000008",
+    "name_zh": "統精加油站男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮西門里環島北路一段138號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "西門里",
+    "latitude": 24.4433729,
+    "longitude": 118.32587348,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "統精股份有限公司",
+    "manager": "統精股份有限公司",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000027",
@@ -217,7 +305,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000040",
@@ -239,7 +327,29 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W040000002",
+    "name_zh": "蔣經國先生紀念館後側男廁",
+    "name_en": "",
+    "address_zh": "金門縣金寧鄉盤山村桃園路",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "盤山村",
+    "latitude": 24.43708466,
+    "longitude": 118.35366606,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000029",
@@ -261,7 +371,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000041",
@@ -283,29 +393,51 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
-    "id": "W010000013",
-    "name_zh": "文化中心男廁",
+    "id": "W040000016",
+    "name_zh": "金酒公司行政大樓女廁",
     "name_en": "",
-    "address_zh": "金門縣金城鎮西門里環島北路一段66號",
+    "address_zh": "金門縣金寧鄉榜林村桃園路1號",
     "address_en": "",
     "county_zh": "金門縣",
     "county_en": "Kinmen",
-    "area_zh": "西門里",
-    "latitude": 24.44097831,
-    "longitude": 118.32308553,
+    "area_zh": "榜林村",
+    "latitude": 24.43247195,
+    "longitude": 118.34323592,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "金門酒廠實業股份有限公司",
+    "manager": "金門酒廠實業股份有限公司",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W040000015",
+    "name_zh": "金酒公司行政大樓男廁",
+    "name_en": "",
+    "address_zh": "金門縣金寧鄉榜林村桃園路1號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "榜林村",
+    "latitude": 24.43243776,
+    "longitude": 118.34326275,
     "grade": "excellent",
     "grade_zh": "特優級",
     "type": "male",
     "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
     "has_diaper": false,
-    "administration": "金門縣文化局",
-    "manager": "金門縣文化局",
-    "last_updated": "2026-11-08"
+    "administration": "金門酒廠實業股份有限公司",
+    "manager": "金門酒廠實業股份有限公司",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000048",
@@ -327,7 +459,7 @@
     "has_diaper": false,
     "administration": "金門酒廠實業股份有限公司",
     "manager": "金門酒廠實業股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000047",
@@ -349,7 +481,7 @@
     "has_diaper": false,
     "administration": "金門酒廠實業股份有限公司",
     "manager": "金門酒廠實業股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000046",
@@ -371,29 +503,7 @@
     "has_diaper": false,
     "administration": "金門酒廠實業股份有限公司",
     "manager": "金門酒廠實業股份有限公司",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W040000008",
-    "name_zh": "李光前將軍廟男廁",
-    "name_en": "",
-    "address_zh": "金門縣金寧鄉古寧村西浦頭",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "古寧村",
-    "latitude": 24.46865891,
-    "longitude": 118.31684383,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "宗教禮儀場所",
-    "has_diaper": false,
-    "administration": "金寧鄉公所",
-    "manager": "金寧鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000025",
@@ -415,7 +525,7 @@
     "has_diaper": false,
     "administration": "金寧鄉公所",
     "manager": "金寧鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000026",
@@ -437,7 +547,29 @@
     "has_diaper": false,
     "administration": "金寧鄉公所",
     "manager": "金寧鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W040000012",
+    "name_zh": "金門加油站男廁",
+    "name_en": "",
+    "address_zh": "金門縣金寧鄉榜林村伯玉路一段",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "榜林村",
+    "latitude": 24.43602846,
+    "longitude": 118.32715038,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "安佳信股份有限公司",
+    "manager": "安佳信股份有限公司",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000042",
@@ -459,7 +591,7 @@
     "has_diaper": false,
     "administration": "安佳信股份有限公司",
     "manager": "安佳信股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000121",
@@ -481,7 +613,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000034",
@@ -503,7 +635,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000033",
@@ -525,7 +657,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000035",
@@ -547,7 +679,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000120",
@@ -569,7 +701,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000060",
@@ -591,7 +723,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000061",
@@ -613,7 +745,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000133",
@@ -635,7 +767,7 @@
     "has_diaper": false,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000135",
@@ -657,7 +789,7 @@
     "has_diaper": true,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000134",
@@ -679,7 +811,7 @@
     "has_diaper": false,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000112",
@@ -701,7 +833,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000058",
@@ -723,7 +855,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000059",
@@ -745,7 +877,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000063",
@@ -767,7 +899,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000062",
@@ -789,7 +921,7 @@
     "has_diaper": false,
     "administration": "金門縣政府",
     "manager": "金門縣政府綜合發展處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000075",
@@ -811,7 +943,7 @@
     "has_diaper": true,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000074",
@@ -833,29 +965,29 @@
     "has_diaper": false,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
-    "id": "W030000025",
-    "name_zh": "金門縣環境保護局男廁",
+    "id": "W040000004",
+    "name_zh": "古寧頭戰史館女廁",
     "name_en": "",
-    "address_zh": "金門縣金湖鎮正義里尚義100號",
+    "address_zh": "金門縣金寧鄉古寧村北山村456號",
     "address_en": "",
     "county_zh": "金門縣",
     "county_en": "Kinmen",
-    "area_zh": "正義里",
-    "latitude": 24.44031206,
-    "longitude": 118.36957203,
+    "area_zh": "古寧村",
+    "latitude": 24.4832288,
+    "longitude": 118.32089777,
     "grade": "excellent",
     "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
+    "type": "female",
+    "type_zh": "女廁所",
     "category": "other",
-    "category_zh": "民眾洽公場所",
+    "category_zh": "觀光地區及風景區",
     "has_diaper": false,
-    "administration": "金門縣環境保護局",
-    "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000005",
@@ -877,29 +1009,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W030000016",
-    "name_zh": "環保公園1號男廁",
-    "name_en": "",
-    "address_zh": "金門縣金湖鎮正義里環保公園",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "正義里",
-    "latitude": 24.43806152,
-    "longitude": 118.3688427,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "公園",
-    "has_diaper": false,
-    "administration": "金門縣環境保護局",
-    "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000132",
@@ -921,7 +1031,51 @@
     "has_diaper": false,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000020",
+    "name_zh": "金門航空站特產中心旁女廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮正義里尚義機場2號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "正義里",
+    "latitude": 24.43529488,
+    "longitude": 118.36739726,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "交通部民用航空局",
+    "manager": "金門航空站",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000019",
+    "name_zh": "金門航空站特產中心旁男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮正義里尚義機場2號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "正義里",
+    "latitude": 24.43522385,
+    "longitude": 118.3673601,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "交通部民用航空局",
+    "manager": "金門航空站",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000021",
@@ -943,7 +1097,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000076",
@@ -965,7 +1119,7 @@
     "has_diaper": false,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000077",
@@ -987,7 +1141,7 @@
     "has_diaper": false,
     "administration": "金門縣環境保護局",
     "manager": "金門縣環境保護局",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000126",
@@ -1009,7 +1163,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000056",
@@ -1031,7 +1185,7 @@
     "has_diaper": false,
     "administration": "金城鎮公所",
     "manager": "金城鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000057",
@@ -1053,51 +1207,7 @@
     "has_diaper": false,
     "administration": "金城鎮公所",
     "manager": "金城鎮公所",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W030000022",
-    "name_zh": "金門航空站大廳1號男廁",
-    "name_en": "",
-    "address_zh": "金門縣金湖鎮正義里尚義機場2號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "正義里",
-    "latitude": 24.43541676,
-    "longitude": 118.3679274,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "交通部民用航空局",
-    "manager": "金門航空站",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W030000023",
-    "name_zh": "金門航空站大廳1號女廁",
-    "name_en": "",
-    "address_zh": "金門縣金湖鎮正義里尚義機場2號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "正義里",
-    "latitude": 24.43541676,
-    "longitude": 118.3679274,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "交通部民用航空局",
-    "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000024",
@@ -1119,7 +1229,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000023",
@@ -1141,7 +1251,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000061",
@@ -1163,7 +1273,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000063",
@@ -1185,7 +1295,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000062",
@@ -1207,7 +1317,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000064",
@@ -1229,7 +1339,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000065",
@@ -1251,7 +1361,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000066",
@@ -1273,7 +1383,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000069",
@@ -1295,7 +1405,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000073",
@@ -1317,7 +1427,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000070",
@@ -1339,7 +1449,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000072",
@@ -1361,7 +1471,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000067",
@@ -1383,7 +1493,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000068",
@@ -1405,7 +1515,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000071",
@@ -1427,7 +1537,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000127",
@@ -1449,7 +1559,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000129",
@@ -1471,7 +1581,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000128",
@@ -1493,7 +1603,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000131",
@@ -1515,7 +1625,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000130",
@@ -1537,29 +1647,29 @@
     "has_diaper": false,
     "administration": "交通部民用航空局",
     "manager": "金門航空站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
-    "id": "W010000028",
-    "name_zh": "金城鎮公所男廁",
+    "id": "W010000024",
+    "name_zh": "金城車站男廁",
     "name_en": "",
-    "address_zh": "金門縣金城鎮北門里民生路2號",
+    "address_zh": "金門縣金城鎮北門里民生路7號",
     "address_en": "",
     "county_zh": "金門縣",
     "county_en": "Kinmen",
     "area_zh": "北門里",
-    "latitude": 24.43282982,
-    "longitude": 118.32068981,
-    "grade": "excellent",
-    "grade_zh": "特優級",
+    "latitude": 24.43328784,
+    "longitude": 118.32006114,
+    "grade": "fair",
+    "grade_zh": "普通級",
     "type": "male",
     "type_zh": "男廁所",
     "category": "other",
-    "category_zh": "民眾洽公場所",
+    "category_zh": "交通",
     "has_diaper": false,
-    "administration": "金城鎮公所",
-    "manager": "金城鎮公所",
-    "last_updated": "2026-11-08"
+    "administration": "金門縣公共車船管理處",
+    "manager": "金門縣公共車船管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000054",
@@ -1581,7 +1691,7 @@
     "has_diaper": false,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000055",
@@ -1603,7 +1713,7 @@
     "has_diaper": true,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000086",
@@ -1625,7 +1735,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000087",
@@ -1647,29 +1757,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處觀光業務科",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W010000026",
-    "name_zh": "總兵署女廁",
-    "name_en": "",
-    "address_zh": "金門縣金城鎮北門里浯江街53號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "北門里",
-    "latitude": 24.43266032,
-    "longitude": 118.31890884,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "金門縣政府觀光處",
-    "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000080",
@@ -1691,7 +1779,7 @@
     "has_diaper": true,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000076",
@@ -1713,7 +1801,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000079",
@@ -1735,7 +1823,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000037",
@@ -1757,7 +1845,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000038",
@@ -1779,7 +1867,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000036",
@@ -1801,7 +1889,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000085",
@@ -1823,29 +1911,29 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
-    "id": "W010000007",
-    "name_zh": "金城民防坑道出口處男廁",
+    "id": "W030000035",
+    "name_zh": "社福館1F女廁",
     "name_en": "",
-    "address_zh": "金門縣金城鎮西門里光前路",
+    "address_zh": "金門縣金湖鎮瓊林里瓊徑路35號",
     "address_en": "",
     "county_zh": "金門縣",
     "county_en": "Kinmen",
-    "area_zh": "西門里",
-    "latitude": 24.43705946,
-    "longitude": 118.31229346,
+    "area_zh": "瓊林里",
+    "latitude": 24.45269446,
+    "longitude": 118.38090154,
     "grade": "excellent",
     "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
+    "type": "female",
+    "type_zh": "女廁所",
     "category": "other",
-    "category_zh": "觀光地區及風景區",
+    "category_zh": "社福機構、集會場所",
     "has_diaper": false,
-    "administration": "金門縣政府觀光處",
-    "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "administration": "金門縣社會福利館",
+    "manager": "金門縣社會福利館",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000083",
@@ -1867,7 +1955,7 @@
     "has_diaper": false,
     "administration": "金門縣社會福利館",
     "manager": "金門縣社會福利館",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000082",
@@ -1889,7 +1977,7 @@
     "has_diaper": false,
     "administration": "金門縣社會福利館",
     "manager": "金門縣社會福利館",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000084",
@@ -1911,7 +1999,7 @@
     "has_diaper": false,
     "administration": "金門縣社會福利館",
     "manager": "金門縣社會福利館",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000086",
@@ -1933,7 +2021,7 @@
     "has_diaper": false,
     "administration": "金門縣社會福利館",
     "manager": "金門縣社會福利館",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000085",
@@ -1955,7 +2043,7 @@
     "has_diaper": false,
     "administration": "金門縣社會福利館",
     "manager": "金門縣社會福利館",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000081",
@@ -1977,7 +2065,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000082",
@@ -1999,7 +2087,7 @@
     "has_diaper": true,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000077",
@@ -2021,7 +2109,29 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000005",
+    "name_zh": "浯江溪停車場2號男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮東門里浯江溪停車場",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "東門里",
+    "latitude": 24.42940378,
+    "longitude": 118.31830429,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金門縣政府觀光處",
+    "manager": "金門縣政府觀光處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000015",
@@ -2043,7 +2153,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000016",
@@ -2065,7 +2175,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000015",
@@ -2087,7 +2197,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000078",
@@ -2109,7 +2219,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000084",
@@ -2131,7 +2241,7 @@
     "has_diaper": true,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000083",
@@ -2153,7 +2263,73 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000006",
+    "name_zh": "浯江溪停車場3號男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮東門里北堤路停車場",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "東門里",
+    "latitude": 24.4290216,
+    "longitude": 118.31571059,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金門縣政府觀光處",
+    "manager": "金門縣政府觀光處",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000018",
+    "name_zh": "體育館-民族路側男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮南門里民族路261號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "南門里",
+    "latitude": 24.43012638,
+    "longitude": 118.31430383,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "金門縣運動發展中心",
+    "manager": "金門縣運動發展中心",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000019",
+    "name_zh": "體育館-民族路側女廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮南門里民族路261號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "南門里",
+    "latitude": 24.43012638,
+    "longitude": 118.31430383,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "金門縣運動發展中心",
+    "manager": "金門縣運動發展中心",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000093",
@@ -2175,7 +2351,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000044",
@@ -2197,7 +2373,7 @@
     "has_diaper": true,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000053",
@@ -2219,7 +2395,7 @@
     "has_diaper": false,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000052",
@@ -2241,7 +2417,51 @@
     "has_diaper": true,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000021",
+    "name_zh": "體育館-北堤路側女廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮南門里民族路261號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "南門里",
+    "latitude": 24.42978082,
+    "longitude": 118.31436463,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "金門縣運動發展中心",
+    "manager": "金門縣運動發展中心",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000020",
+    "name_zh": "體育館-北堤路側男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮南門里民族路261號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "南門里",
+    "latitude": 24.42976496,
+    "longitude": 118.31432638,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "金門縣運動發展中心",
+    "manager": "金門縣運動發展中心",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000113",
@@ -2263,7 +2483,7 @@
     "has_diaper": true,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000112",
@@ -2285,7 +2505,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000111",
@@ -2307,7 +2527,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000072",
@@ -2329,7 +2549,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000071",
@@ -2351,7 +2571,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000070",
@@ -2373,7 +2593,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000073",
@@ -2395,7 +2615,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000023",
@@ -2417,51 +2637,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W010000023",
-    "name_zh": "體育場司令台下方性別友善廁所",
-    "name_en": "",
-    "address_zh": "金門縣金城鎮南門里民族路",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "南門里",
-    "latitude": 24.43017519,
-    "longitude": 118.31240414,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "性別友善廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "金門縣運動發展中心",
-    "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W010000023",
-    "name_zh": "體育場司令台下方性別友善廁所",
-    "name_en": "",
-    "address_zh": "金門縣金城鎮南門里民族路",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "南門里",
-    "latitude": 24.43017519,
-    "longitude": 118.31240414,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "性別友善廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "金門縣運動發展中心",
-    "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000094",
@@ -2483,7 +2659,7 @@
     "has_diaper": false,
     "administration": "金門縣運動發展中心",
     "manager": "金門縣運動發展中心",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000048",
@@ -2505,7 +2681,7 @@
     "has_diaper": false,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000046",
@@ -2527,7 +2703,7 @@
     "has_diaper": false,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000047",
@@ -2549,7 +2725,7 @@
     "has_diaper": false,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000032",
@@ -2571,7 +2747,51 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000032",
+    "name_zh": "特約茶室展示館女廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮瓊林里小徑126號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "瓊林里",
+    "latitude": 24.44837978,
+    "longitude": 118.3848777,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": true,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000032",
+    "name_zh": "特約茶室展示館女廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮瓊林里小徑126號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "瓊林里",
+    "latitude": 24.44837978,
+    "longitude": 118.3848777,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": true,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000119",
@@ -2593,7 +2813,29 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000031",
+    "name_zh": "特約茶室展示館男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮瓊林里小徑126號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "瓊林里",
+    "latitude": 24.44852012,
+    "longitude": 118.38492634,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000068",
@@ -2615,7 +2857,7 @@
     "has_diaper": false,
     "administration": "金城鎮公所",
     "manager": "金城鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000069",
@@ -2637,7 +2879,7 @@
     "has_diaper": false,
     "administration": "金城鎮公所",
     "manager": "金城鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000067",
@@ -2659,7 +2901,7 @@
     "has_diaper": false,
     "administration": "金城鎮公所",
     "manager": "金城鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000009",
@@ -2681,7 +2923,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000009",
@@ -2703,7 +2945,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000052",
@@ -2725,7 +2967,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處西區管理站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W040000032",
@@ -2747,7 +2989,7 @@
     "has_diaper": false,
     "administration": "金寧鄉公所",
     "manager": "金寧鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000018",
@@ -2769,7 +3011,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000059",
@@ -2791,7 +3033,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000060",
@@ -2813,7 +3055,7 @@
     "has_diaper": true,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000066",
@@ -2835,7 +3077,7 @@
     "has_diaper": true,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000043",
@@ -2857,7 +3099,29 @@
     "has_diaper": false,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000043",
+    "name_zh": "延平郡王祠女廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮賢庵里夏墅西北方",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "賢庵里",
+    "latitude": 24.4244304,
+    "longitude": 118.30509173,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "宗教禮儀場所",
+    "has_diaper": false,
+    "administration": "金門縣養護工程所",
+    "manager": "金門縣養護工程所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000042",
@@ -2879,29 +3143,7 @@
     "has_diaper": false,
     "administration": "金門縣養護工程所",
     "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W010000042",
-    "name_zh": "延平郡王祠男廁",
-    "name_en": "",
-    "address_zh": "金門縣金城鎮賢庵里夏墅西北方",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "賢庵里",
-    "latitude": 24.42441697,
-    "longitude": 118.30509977,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "宗教禮儀場所",
-    "has_diaper": false,
-    "administration": "金門縣養護工程所",
-    "manager": "金門縣養護工程所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000118",
@@ -2923,29 +3165,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W030000015",
-    "name_zh": "陳景蘭洋樓男廁",
-    "name_en": "",
-    "address_zh": "金門縣金湖鎮正義里成功1號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "正義里",
-    "latitude": 24.43734437,
-    "longitude": 118.39001474,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "金湖鎮公所",
-    "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000047",
@@ -2967,7 +3187,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000046",
@@ -2989,7 +3209,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000045",
@@ -3011,7 +3231,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000114",
@@ -3033,7 +3253,7 @@
     "has_diaper": true,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000115",
@@ -3055,73 +3275,29 @@
     "has_diaper": true,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
-    "id": "W030000038",
-    "name_zh": "北基后園68號加油站混合廁所",
+    "id": "W030000002",
+    "name_zh": "太武山1號男廁",
     "name_en": "",
-    "address_zh": "金門縣金湖鎮新湖里后園68號",
+    "address_zh": "金門縣金湖鎮山外里玉章路",
     "address_en": "",
     "county_zh": "金門縣",
     "county_en": "Kinmen",
-    "area_zh": "新湖里",
-    "latitude": 24.43863571,
-    "longitude": 118.40502815,
+    "area_zh": "山外里",
+    "latitude": 24.45612284,
+    "longitude": 118.40260996,
     "grade": "excellent",
     "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "混合廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "北基國際股份有限公司",
-    "manager": "北基國際股份有限公司",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W010000039",
-    "name_zh": "金門港旅運中心1F無障礙廁所",
-    "name_en": "",
-    "address_zh": "金門縣金城鎮金水里金豐路300號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "金水里",
-    "latitude": 24.41811815,
-    "longitude": 118.29135344,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
+    "type": "male",
+    "type_zh": "男廁所",
     "category": "other",
-    "category_zh": "交通",
+    "category_zh": "觀光地區及風景區",
     "has_diaper": false,
-    "administration": "金門縣港務處",
-    "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W010000038",
-    "name_zh": "金門港旅運中心1F女廁",
-    "name_en": "",
-    "address_zh": "金門縣金城鎮金水里金豐路300號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "金水里",
-    "latitude": 24.41811815,
-    "longitude": 118.29135344,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "金門縣港務處",
-    "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000037",
@@ -3143,7 +3319,29 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000037",
+    "name_zh": "金門港旅運中心1F男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮金水里金豐路300號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "金水里",
+    "latitude": 24.41811815,
+    "longitude": 118.29135344,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "金門縣港務處",
+    "manager": "金門縣港務處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000039",
@@ -3165,7 +3363,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000038",
@@ -3187,7 +3385,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000101",
@@ -3209,7 +3407,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000097",
@@ -3231,7 +3429,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000098",
@@ -3253,7 +3451,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000100",
@@ -3275,7 +3473,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000095",
@@ -3297,7 +3495,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000103",
@@ -3319,7 +3517,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000102",
@@ -3341,7 +3539,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000099",
@@ -3363,7 +3561,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000108",
@@ -3385,7 +3583,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000109",
@@ -3407,7 +3605,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000111",
@@ -3429,7 +3627,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000110",
@@ -3451,7 +3649,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000113",
@@ -3473,7 +3671,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000114",
@@ -3495,7 +3693,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000107",
@@ -3517,7 +3715,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000064",
@@ -3539,7 +3737,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000090",
@@ -3561,7 +3759,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000091",
@@ -3583,7 +3781,73 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000033",
+    "name_zh": "金水國小女廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮金水里前水頭47號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "金水里",
+    "latitude": 24.40947069,
+    "longitude": 118.29808426,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處西區管理站",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000032",
+    "name_zh": "金水國小男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮金水里前水頭47號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "金水里",
+    "latitude": 24.40947069,
+    "longitude": 118.29808426,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "內政部國家公園署",
+    "manager": "金門國家公園管理處西區管理站",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000014",
+    "name_zh": "金門陶瓷廠男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮新湖里漁村14號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "新湖里",
+    "latitude": 24.43536089,
+    "longitude": 118.4069599,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "金門縣陶瓷廠",
+    "manager": "金門縣陶瓷廠",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000094",
@@ -3605,7 +3869,7 @@
     "has_diaper": false,
     "administration": "金門縣陶瓷廠",
     "manager": "金門縣陶瓷廠",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000088",
@@ -3627,7 +3891,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處西區管理站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000105",
@@ -3649,7 +3913,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000104",
@@ -3671,7 +3935,51 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000035",
+    "name_zh": "水頭商港旅客服務中心女廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮金水里西海路一段5號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "金水里",
+    "latitude": 24.41550658,
+    "longitude": 118.28672782,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金門縣港務處",
+    "manager": "金門縣港務處",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000034",
+    "name_zh": "水頭商港旅客服務中心男廁",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮金水里西海路一段5號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "金水里",
+    "latitude": 24.41541866,
+    "longitude": 118.28673854,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金門縣港務處",
+    "manager": "金門縣港務處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000106",
@@ -3693,7 +4001,29 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W010000036",
+    "name_zh": "水頭商港旅客服務中心無障礙廁所",
+    "name_en": "",
+    "address_zh": "金門縣金城鎮金水里西海路一段5號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "金水里",
+    "latitude": 24.41539912,
+    "longitude": 118.2866849,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金門縣港務處",
+    "manager": "金門縣港務處",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000025",
@@ -3715,7 +4045,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000028",
@@ -3737,7 +4067,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000023",
@@ -3759,7 +4089,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000024",
@@ -3781,7 +4111,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000027",
@@ -3803,7 +4133,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000026",
@@ -3825,7 +4155,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000096",
@@ -3847,7 +4177,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000087",
@@ -3869,7 +4199,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000089",
@@ -3891,7 +4221,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000088",
@@ -3913,7 +4243,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000041",
@@ -3935,7 +4265,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000040",
@@ -3957,7 +4287,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000089",
@@ -3979,7 +4309,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000075",
@@ -4001,7 +4331,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000074",
@@ -4023,7 +4353,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000124",
@@ -4045,7 +4375,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000125",
@@ -4067,7 +4397,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000056",
@@ -4089,7 +4419,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W010000065",
@@ -4111,7 +4441,7 @@
     "has_diaper": false,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000049",
@@ -4133,7 +4463,7 @@
     "has_diaper": false,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000051",
@@ -4155,7 +4485,7 @@
     "has_diaper": true,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000050",
@@ -4177,7 +4507,7 @@
     "has_diaper": false,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000031",
@@ -4199,7 +4529,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000029",
@@ -4221,7 +4551,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000030",
@@ -4243,7 +4573,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000034",
@@ -4265,7 +4595,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000033",
@@ -4287,7 +4617,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000032",
@@ -4309,7 +4639,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000039",
@@ -4331,7 +4661,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000038",
@@ -4353,7 +4683,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000035",
@@ -4375,7 +4705,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000036",
@@ -4397,7 +4727,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000037",
@@ -4419,7 +4749,7 @@
     "has_diaper": false,
     "administration": "金門縣文化園區管理所",
     "manager": "金門縣文化園區管理所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000006",
@@ -4441,7 +4771,29 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000006",
+    "name_zh": "新市里菜市場男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮新市里新市里菜市場停車場旁",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "新市里",
+    "latitude": 24.44070032,
+    "longitude": 118.41447221,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "金湖鎮公所",
+    "manager": "金湖鎮公所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000047",
@@ -4463,7 +4815,7 @@
     "has_diaper": true,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000046",
@@ -4485,7 +4837,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000002",
@@ -4507,29 +4859,7 @@
     "has_diaper": false,
     "administration": "旺達鴻股份有限公司",
     "manager": "旺達鴻股份有限公司",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W020000002",
-    "name_zh": "沙美加油站男廁",
-    "name_en": "",
-    "address_zh": "金門縣金沙鎮汶沙里環島北路四段569號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "汶沙里",
-    "latitude": 24.49061784,
-    "longitude": 118.40998731,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "旺達鴻股份有限公司",
-    "manager": "旺達鴻股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000057",
@@ -4551,7 +4881,7 @@
     "has_diaper": false,
     "administration": "旺達鴻股份有限公司",
     "manager": "旺達鴻股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000058",
@@ -4573,7 +4903,7 @@
     "has_diaper": false,
     "administration": "旺達鴻股份有限公司",
     "manager": "旺達鴻股份有限公司",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000053",
@@ -4595,7 +4925,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000052",
@@ -4617,7 +4947,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000054",
@@ -4639,7 +4969,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000101",
@@ -4661,7 +4991,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000102",
@@ -4683,7 +5013,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000105",
@@ -4705,7 +5035,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000103",
@@ -4727,7 +5057,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000100",
@@ -4749,7 +5079,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000104",
@@ -4771,7 +5101,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000106",
@@ -4793,7 +5123,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000107",
@@ -4815,29 +5145,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W030000048",
-    "name_zh": "金湖鎮立圖書館1F男廁",
-    "name_en": "",
-    "address_zh": "金門縣金湖鎮新市里林森路6之2號",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "新市里",
-    "latitude": 24.44181475,
-    "longitude": 118.41677137,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "金湖鎮公所",
-    "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000013",
@@ -4859,7 +5167,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000116",
@@ -4881,7 +5189,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000117",
@@ -4903,7 +5211,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000019",
@@ -4925,7 +5233,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000016",
@@ -4947,7 +5255,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000017",
@@ -4969,7 +5277,29 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W020000001",
+    "name_zh": "沙美車站男廁",
+    "name_en": "",
+    "address_zh": "金門縣金沙鎮汶沙里環島東路一段112號",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "汶沙里",
+    "latitude": 24.48903257,
+    "longitude": 118.4133272,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金沙鎮公所",
+    "manager": "金沙鎮公所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000018",
@@ -4991,7 +5321,29 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W020000003",
+    "name_zh": "汶沙里菜市場男廁",
+    "name_en": "",
+    "address_zh": "金門縣金沙鎮汶沙里汶沙里菜市場旁",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "汶沙里",
+    "latitude": 24.48989118,
+    "longitude": 118.41428462,
+    "grade": "fair",
+    "grade_zh": "普通級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "金沙鎮公所",
+    "manager": "金沙鎮公所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000123",
@@ -5013,7 +5365,7 @@
     "has_diaper": false,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000122",
@@ -5035,7 +5387,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000024",
@@ -5057,7 +5409,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000026",
@@ -5079,7 +5431,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000025",
@@ -5101,7 +5453,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000049",
@@ -5123,7 +5475,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處烈嶼區管理站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000048",
@@ -5145,7 +5497,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處烈嶼區管理站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000047",
@@ -5167,7 +5519,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處烈嶼區管理站",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000060",
@@ -5189,7 +5541,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000059",
@@ -5211,7 +5563,7 @@
     "has_diaper": true,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000043",
@@ -5233,7 +5585,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000042",
@@ -5255,7 +5607,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000044",
@@ -5277,7 +5629,7 @@
     "has_diaper": false,
     "administration": "金沙鎮公所",
     "manager": "金沙鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000055",
@@ -5299,7 +5651,7 @@
     "has_diaper": false,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000110",
@@ -5321,7 +5673,29 @@
     "has_diaper": true,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000012",
+    "name_zh": "榕園男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮山外里安民",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "山外里",
+    "latitude": 24.44373013,
+    "longitude": 118.43014453,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "金門縣林務所",
+    "manager": "金門縣林務所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000056",
@@ -5343,7 +5717,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000057",
@@ -5365,7 +5739,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000058",
@@ -5387,7 +5761,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000027",
@@ -5409,29 +5783,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
-  },
-  {
-    "id": "W030000027",
-    "name_zh": "82據點男廁",
-    "name_en": "",
-    "address_zh": "金門縣金湖鎮新湖里82據點",
-    "address_en": "",
-    "county_zh": "金門縣",
-    "county_en": "Kinmen",
-    "area_zh": "新湖里",
-    "latitude": 24.42500748,
-    "longitude": 118.42756424,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "金湖鎮公所",
-    "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000078",
@@ -5453,7 +5805,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000079",
@@ -5475,7 +5827,7 @@
     "has_diaper": true,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000037",
@@ -5497,7 +5849,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000036",
@@ -5519,7 +5871,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000018",
@@ -5541,7 +5893,7 @@
     "has_diaper": false,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000019",
@@ -5563,7 +5915,7 @@
     "has_diaper": false,
     "administration": "金門縣公共車船管理處",
     "manager": "金門縣公共車船管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000056",
@@ -5585,7 +5937,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000039",
@@ -5607,7 +5959,7 @@
     "has_diaper": true,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000023",
@@ -5629,7 +5981,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000097",
@@ -5651,7 +6003,7 @@
     "has_diaper": false,
     "administration": "金門縣畜產試驗所",
     "manager": "金門縣畜產試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000095",
@@ -5673,7 +6025,7 @@
     "has_diaper": false,
     "administration": "金門縣畜產試驗所",
     "manager": "金門縣畜產試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000096",
@@ -5695,7 +6047,7 @@
     "has_diaper": false,
     "administration": "金門縣畜產試驗所",
     "manager": "金門縣畜產試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000080",
@@ -5717,7 +6069,7 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000081",
@@ -5739,7 +6091,7 @@
     "has_diaper": true,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000021",
@@ -5761,7 +6113,7 @@
     "has_diaper": true,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000020",
@@ -5783,7 +6135,7 @@
     "has_diaper": false,
     "administration": "金門縣林務所",
     "manager": "金門縣林務所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000048",
@@ -5805,7 +6157,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000049",
@@ -5827,7 +6179,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000050",
@@ -5849,7 +6201,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000109",
@@ -5871,7 +6223,7 @@
     "has_diaper": false,
     "administration": "金門縣畜產試驗所",
     "manager": "金門縣畜產試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000108",
@@ -5893,7 +6245,7 @@
     "has_diaper": false,
     "administration": "金門縣畜產試驗所",
     "manager": "金門縣畜產試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000098",
@@ -5915,7 +6267,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000099",
@@ -5937,7 +6289,7 @@
     "has_diaper": false,
     "administration": "金湖鎮公所",
     "manager": "金湖鎮公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000093",
@@ -5959,7 +6311,73 @@
     "has_diaper": false,
     "administration": "金門縣港務處",
     "manager": "金門縣港務處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000029",
+    "name_zh": "料羅碼頭2號男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮料羅里金港路",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "料羅里",
+    "latitude": 24.40801378,
+    "longitude": 118.43018208,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "金門縣港務處",
+    "manager": "金門縣港務處",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W050000008",
+    "name_zh": "八達樓子男廁",
+    "name_en": "",
+    "address_zh": "金門縣烈嶼鄉林湖村九井路",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "林湖村",
+    "latitude": 24.43003578,
+    "longitude": 118.24610207,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "烈嶼鄉公所",
+    "manager": "烈嶼鄉公所",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W050000009",
+    "name_zh": "八達樓子女廁",
+    "name_en": "",
+    "address_zh": "金門縣烈嶼鄉林湖村九井路",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "林湖村",
+    "latitude": 24.43004311,
+    "longitude": 118.24608866,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "烈嶼鄉公所",
+    "manager": "烈嶼鄉公所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000020",
@@ -5981,7 +6399,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000021",
@@ -6003,7 +6421,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000022",
@@ -6025,7 +6443,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000027",
@@ -6047,7 +6465,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000028",
@@ -6069,7 +6487,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000030",
@@ -6091,7 +6509,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000031",
@@ -6113,7 +6531,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000029",
@@ -6135,7 +6553,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000033",
@@ -6157,7 +6575,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000034",
@@ -6179,7 +6597,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000035",
@@ -6201,7 +6619,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000052",
@@ -6223,7 +6641,7 @@
     "has_diaper": true,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000053",
@@ -6245,7 +6663,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000051",
@@ -6267,7 +6685,7 @@
     "has_diaper": false,
     "administration": "金門縣政府觀光處",
     "manager": "金門縣政府觀光處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000050",
@@ -6289,7 +6707,7 @@
     "has_diaper": false,
     "administration": "行政院衛生福利部",
     "manager": "衛生福利部金門醫院烈嶼分院",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000051",
@@ -6311,7 +6729,7 @@
     "has_diaper": false,
     "administration": "行政院衛生福利部",
     "manager": "衛生福利部金門醫院烈嶼分院",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000040",
@@ -6333,7 +6751,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000042",
@@ -6355,7 +6773,7 @@
     "has_diaper": true,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000044",
@@ -6377,7 +6795,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000041",
@@ -6399,7 +6817,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000043",
@@ -6421,7 +6839,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000041",
@@ -6443,7 +6861,51 @@
     "has_diaper": false,
     "administration": "金門縣農產試驗所",
     "manager": "金門縣農產試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000041",
+    "name_zh": "休閒農場女廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮溪湖里后壟",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "溪湖里",
+    "latitude": 24.44669737,
+    "longitude": 118.44712006,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "金門縣農產試驗所",
+    "manager": "金門縣農產試驗所",
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000041",
+    "name_zh": "休閒農場女廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮溪湖里后壟",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "溪湖里",
+    "latitude": 24.44669737,
+    "longitude": 118.44712006,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "金門縣農產試驗所",
+    "manager": "金門縣農產試驗所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000040",
@@ -6465,7 +6927,29 @@
     "has_diaper": false,
     "administration": "金門縣農業試驗所",
     "manager": "金門縣農業試驗所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
+  },
+  {
+    "id": "W030000040",
+    "name_zh": "休閒農場男廁",
+    "name_en": "",
+    "address_zh": "金門縣金湖鎮溪湖里后壟",
+    "address_en": "",
+    "county_zh": "金門縣",
+    "county_en": "Kinmen",
+    "area_zh": "溪湖里",
+    "latitude": 24.44671885,
+    "longitude": 118.44712291,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "金門縣農業試驗所",
+    "manager": "金門縣農業試驗所",
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000055",
@@ -6487,7 +6971,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000010",
@@ -6509,7 +6993,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W020000054",
@@ -6531,7 +7015,7 @@
     "has_diaper": true,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000017",
@@ -6553,7 +7037,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000046",
@@ -6575,7 +7059,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000045",
@@ -6597,7 +7081,7 @@
     "has_diaper": false,
     "administration": "內政部國家公園署",
     "manager": "金門國家公園管理處",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000090",
@@ -6619,7 +7103,7 @@
     "has_diaper": false,
     "administration": "金門區漁會",
     "manager": "金門區漁會",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000091",
@@ -6641,7 +7125,7 @@
     "has_diaper": false,
     "administration": "金門區漁會",
     "manager": "金門區漁會",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W030000092",
@@ -6663,7 +7147,7 @@
     "has_diaper": false,
     "administration": "金門區漁會",
     "manager": "金門區漁會",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000015",
@@ -6685,7 +7169,7 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   {
     "id": "W050000016",
@@ -6707,6 +7191,6 @@
     "has_diaper": false,
     "administration": "烈嶼鄉公所",
     "manager": "烈嶼鄉公所",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   }
 ]
