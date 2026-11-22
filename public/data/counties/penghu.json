@@ -19,7 +19,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000535",
@@ -41,7 +41,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000534",
@@ -63,7 +63,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000537",
@@ -85,7 +85,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000536",
@@ -107,7 +107,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000541",
@@ -129,7 +129,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000539",
@@ -151,7 +151,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000540",
@@ -173,7 +173,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000486",
@@ -195,7 +195,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000524",
@@ -217,29 +217,7 @@
     "has_diaper": false,
     "administration": "水仙宮管委會",
     "manager": "水仙宮管委會",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000524",
-    "name_zh": "蒔裡社區公廁女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市嵵裡里蒔裡水仙宮",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "嵵裡里",
-    "latitude": 23.5249728,
-    "longitude": 119.5701642,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "宗教禮儀場所",
-    "has_diaper": false,
-    "administration": "水仙宮管委會",
-    "manager": "水仙宮管委會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000523",
@@ -261,7 +239,7 @@
     "has_diaper": false,
     "administration": "水仙宮管委會",
     "manager": "水仙宮管委會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000523",
@@ -283,7 +261,7 @@
     "has_diaper": false,
     "administration": "水仙宮管委會",
     "manager": "水仙宮管委會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000484",
@@ -305,7 +283,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000485",
@@ -327,7 +305,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000563",
@@ -349,7 +327,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000562",
@@ -371,7 +349,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000564",
@@ -393,7 +371,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000495",
@@ -415,29 +393,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000495",
-    "name_zh": "澎南圖書分館男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市鎖港里鎖港309號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "鎖港里",
-    "latitude": 23.52844151,
-    "longitude": 119.60268259,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000497",
@@ -459,29 +415,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000497",
-    "name_zh": "澎南圖書分館無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市鎖港里鎖港309號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "鎖港里",
-    "latitude": 23.52852021,
-    "longitude": 119.60268259,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000496",
@@ -503,29 +437,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000496",
-    "name_zh": "澎南圖書分館女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市鎖港里鎖港309號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "鎖港里",
-    "latitude": 23.52846119,
-    "longitude": 119.60276842,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000438",
@@ -547,29 +459,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000438",
-    "name_zh": "三總2F復健區前無障礙廁所",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.5543263,
-    "longitude": 119.5837009,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000442",
@@ -591,7 +481,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000443",
@@ -613,29 +503,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000443",
-    "name_zh": "三總4F婦兒門診區無障礙廁所",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.5543332,
-    "longitude": 119.5837607,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000429",
@@ -657,7 +525,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000430",
@@ -679,7 +547,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000436",
@@ -701,29 +569,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000436",
-    "name_zh": "三總2F體檢區前女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.5544867,
-    "longitude": 119.5837623,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000427",
@@ -745,7 +591,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000445",
@@ -767,29 +613,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000445",
-    "name_zh": "三總B1購物區女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.55450661,
-    "longitude": 119.58390713,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000440",
@@ -811,29 +635,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000440",
-    "name_zh": "三總3F加護病房區男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.55458529,
-    "longitude": 119.5838213,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000441",
@@ -855,7 +657,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000434",
@@ -877,7 +679,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000435",
@@ -899,7 +701,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000474",
@@ -921,7 +723,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000444",
@@ -943,7 +745,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000433",
@@ -965,29 +767,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000433",
-    "name_zh": "三總2F檢驗科前男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.5547305,
-    "longitude": 119.5838647,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000472",
@@ -1009,7 +789,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000428",
@@ -1031,29 +811,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000428",
-    "name_zh": "三總1F放射科混合廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.5547671,
-    "longitude": 119.5838776,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "混合廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000425",
@@ -1075,7 +833,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000426",
@@ -1097,29 +855,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000426",
-    "name_zh": "三總1F門診區無障礙公廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.5548101,
-    "longitude": 119.5839137,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000431",
@@ -1141,7 +877,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000432",
@@ -1163,7 +899,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000437",
@@ -1185,29 +921,7 @@
     "has_diaper": false,
     "administration": "三軍總醫院澎湖分院",
     "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000437",
-    "name_zh": "三總2F復健區前混合廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市前寮里90號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "前寮里",
-    "latitude": 23.55486067,
-    "longitude": 119.58420753,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "混合廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "三軍總醫院澎湖分院",
-    "manager": "三軍總醫院澎湖分院",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000473",
@@ -1229,7 +943,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000471",
@@ -1251,7 +965,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000469",
@@ -1273,7 +987,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000470",
@@ -1295,17 +1009,17 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000009",
     "name_zh": "馬公港旅客服務中心1F無障礙廁",
     "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
+    "address_zh": "澎湖縣馬公市復興里臨海路36-1號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
-    "area_zh": "啟明里",
+    "area_zh": "復興里",
     "latitude": 23.56298404,
     "longitude": 119.56439137,
     "grade": "excellent",
@@ -1317,161 +1031,117 @@
     "has_diaper": true,
     "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
     "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
-    "id": "X010000009",
-    "name_zh": "馬公港旅客服務中心1F無障礙廁",
+    "id": "X010000008",
+    "name_zh": "馬公港旅客服務中心1F女廁",
     "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
+    "address_zh": "澎湖縣馬公市復興里臨海路36-1號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56298404,
-    "longitude": 119.56439137,
+    "area_zh": "復興里",
+    "latitude": 23.56299387,
+    "longitude": 119.56440747,
     "grade": "excellent",
     "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
+    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000007",
+    "name_zh": "馬公港旅客服務中心1F男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市復興里臨海路36-1號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "復興里",
+    "latitude": 23.56301846,
+    "longitude": 119.56443429,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
+    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000600",
+    "name_zh": "馬公港旅運中心無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市復興里中正路1號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "復興里",
+    "latitude": 23.563008,
+    "longitude": 119.564841,
+    "grade": "fail",
+    "grade_zh": "不合格",
     "type": "accessible",
     "type_zh": "無障礙廁所",
     "category": "other",
     "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
+    "has_diaper": false,
+    "administration": "臺灣港務股份有限公司高雄港務分公司馬公管理處",
+    "manager": "臺灣港務股份有限公司高雄港務分公司馬公管理處",
+    "last_updated": "2026-11-22"
   },
   {
-    "id": "X010000008",
-    "name_zh": "馬公港旅客服務中心1F女廁",
+    "id": "X010000599",
+    "name_zh": "馬公港旅運中心女廁",
     "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
+    "address_zh": "澎湖縣馬公市復興里中正路1號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56299387,
-    "longitude": 119.56440747,
-    "grade": "excellent",
-    "grade_zh": "特優級",
+    "area_zh": "復興里",
+    "latitude": 23.563008,
+    "longitude": 119.564841,
+    "grade": "fail",
+    "grade_zh": "不合格",
     "type": "female",
     "type_zh": "女廁所",
     "category": "other",
     "category_zh": "交通",
     "has_diaper": false,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
+    "administration": "臺灣港務股份有限公司高雄港務分公司馬公管理處",
+    "manager": "臺灣港務股份有限公司高雄港務分公司馬公管理處",
+    "last_updated": "2026-11-22"
   },
   {
-    "id": "X010000008",
-    "name_zh": "馬公港旅客服務中心1F女廁",
+    "id": "X010000598",
+    "name_zh": "馬公港旅運中心男廁",
     "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
+    "address_zh": "澎湖縣馬公市復興里中正路1號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56299387,
-    "longitude": 119.56440747,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000008",
-    "name_zh": "馬公港旅客服務中心1F女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56299387,
-    "longitude": 119.56440747,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000007",
-    "name_zh": "馬公港旅客服務中心1F男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56301846,
-    "longitude": 119.56443429,
-    "grade": "excellent",
-    "grade_zh": "特優級",
+    "area_zh": "復興里",
+    "latitude": 23.563008,
+    "longitude": 119.564841,
+    "grade": "fail",
+    "grade_zh": "不合格",
     "type": "male",
     "type_zh": "男廁所",
     "category": "other",
     "category_zh": "交通",
     "has_diaper": false,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000007",
-    "name_zh": "馬公港旅客服務中心1F男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56301846,
-    "longitude": 119.56443429,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000007",
-    "name_zh": "馬公港旅客服務中心1F男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市啟明里臨海路36-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "啟明里",
-    "latitude": 23.56301846,
-    "longitude": 119.56443429,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "manager": "臺灣港務股份有限公司高雄港務公司馬公營運處",
-    "last_updated": "2026-11-15"
+    "administration": "臺灣港務股份有限公司高雄港務分公司馬公管理處",
+    "manager": "臺灣港務股份有限公司高雄港務分公司馬公管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000019",
@@ -1493,7 +1163,7 @@
     "has_diaper": false,
     "administration": "澎湖縣文化局展演科",
     "manager": "澎湖縣文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000020",
@@ -1515,7 +1185,7 @@
     "has_diaper": false,
     "administration": "澎湖縣文化局展演科",
     "manager": "澎湖縣文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000021",
@@ -1537,7 +1207,7 @@
     "has_diaper": true,
     "administration": "澎湖縣文化局展演科",
     "manager": "澎湖縣文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000022",
@@ -1559,29 +1229,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司馬公站",
     "manager": "台灣中油公司馬公站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000022",
-    "name_zh": "台灣中油馬公加油站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市重慶里民福路18號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "重慶里",
-    "latitude": 23.564964,
-    "longitude": 119.568673,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司馬公站",
-    "manager": "台灣中油公司馬公站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000023",
@@ -1603,7 +1251,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司馬公站",
     "manager": "台灣中油公司馬公站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000023",
@@ -1625,29 +1273,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司馬公站",
     "manager": "台灣中油公司馬公站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X050000004",
-    "name_zh": "鴛鴦窟男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣望安鄉東安村東安",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "東安村",
-    "latitude": 23.381744,
-    "longitude": 119.506934,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000005",
@@ -1669,7 +1295,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000006",
@@ -1691,7 +1317,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000004",
@@ -1713,7 +1339,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000098",
@@ -1735,7 +1361,7 @@
     "has_diaper": false,
     "administration": "澎湖區漁會",
     "manager": "澎湖區漁會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000098",
@@ -1757,51 +1383,7 @@
     "has_diaper": false,
     "administration": "澎湖區漁會",
     "manager": "澎湖區漁會",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000098",
-    "name_zh": "菊島之星農特產中心混合廁所",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市光復里漁隆路50號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "光復里",
-    "latitude": 23.56579661,
-    "longitude": 119.56989527,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "混合廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "澎湖區漁會",
-    "manager": "澎湖區漁會",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000096",
-    "name_zh": "澎湖縣長青活動中心無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市中興里介壽路7-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "中興里",
-    "latitude": 23.567373,
-    "longitude": 119.561568,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府社會處",
-    "manager": "澎湖縣政府社會處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000095",
@@ -1823,7 +1405,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府社會處",
     "manager": "澎湖縣政府社會處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000094",
@@ -1845,7 +1427,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府社會處",
     "manager": "澎湖縣政府社會處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000095",
+    "name_zh": "澎湖縣長青活動中心男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市中興里介壽路7-1號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "中興里",
+    "latitude": 23.567373,
+    "longitude": 119.561568,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "社福機構、集會場所",
+    "has_diaper": false,
+    "administration": "澎湖縣政府社會處",
+    "manager": "澎湖縣政府社會處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000096",
@@ -1867,7 +1471,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府社會處",
     "manager": "澎湖縣政府社會處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000103",
@@ -1889,7 +1493,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000013",
@@ -1911,29 +1515,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府公共車船管理處",
     "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000013",
-    "name_zh": "澎湖公車總站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市長安里民族路58-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "長安里",
-    "latitude": 23.56736795,
-    "longitude": 119.56455029,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府公共車船管理處",
-    "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000106",
@@ -1955,7 +1537,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000014",
@@ -1977,51 +1559,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府公共車船管理處",
     "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000014",
-    "name_zh": "澎湖公車總站無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市長安里民族路58-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "長安里",
-    "latitude": 23.5675078,
-    "longitude": 119.5645053,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府公共車船管理處",
-    "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000014",
-    "name_zh": "澎湖公車總站無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市長安里民族路58-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "長安里",
-    "latitude": 23.5675078,
-    "longitude": 119.5645053,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府公共車船管理處",
-    "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000012",
@@ -2043,7 +1581,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府公共車船管理處",
     "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000012",
@@ -2065,29 +1603,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府公共車船管理處",
     "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000012",
-    "name_zh": "澎湖公車總站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市長安里民族路58-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "長安里",
-    "latitude": 23.5675138,
-    "longitude": 119.5645863,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府公共車船管理處",
-    "manager": "澎湖縣政府公共車船管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000102",
@@ -2109,7 +1625,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000102",
+    "name_zh": "南海遊客服務中心女廁2",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市光復里新營路25號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "光復里",
+    "latitude": 23.56632765,
+    "longitude": 119.5720464,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處",
+    "manager": "澎湖國家風景區管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000105",
@@ -2131,7 +1669,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000105",
+    "name_zh": "南海遊客服務中心男廁2",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市光復里新營路25號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "光復里",
+    "latitude": 23.56635715,
+    "longitude": 119.57211614,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處",
+    "manager": "澎湖國家風景區管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000110",
@@ -2153,7 +1713,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000104",
@@ -2175,7 +1735,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000101",
@@ -2197,7 +1757,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000093",
@@ -2219,7 +1779,7 @@
     "has_diaper": false,
     "administration": "救國團總部",
     "manager": "救國團總部",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000092",
@@ -2241,51 +1801,7 @@
     "has_diaper": false,
     "administration": "救國團總部",
     "manager": "救國團總部",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000092",
-    "name_zh": "救國團青年活動中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市中興里介壽路11號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "中興里",
-    "latitude": 23.56855012,
-    "longitude": 119.56371546,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "救國團總部",
-    "manager": "救國團總部",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000092",
-    "name_zh": "救國團青年活動中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市中興里介壽路11號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "中興里",
-    "latitude": 23.56855012,
-    "longitude": 119.56371546,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "救國團總部",
-    "manager": "救國團總部",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000371",
@@ -2307,7 +1823,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000371",
@@ -2329,29 +1845,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000371",
-    "name_zh": "文澳公有零售市場後棟無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里文德路3號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5644832,
-    "longitude": 119.5816831,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000369",
@@ -2373,51 +1867,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000369",
-    "name_zh": "文澳公有零售市場後棟女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里文德路3號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5645093,
-    "longitude": 119.5816677,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000369",
-    "name_zh": "文澳公有零售市場後棟女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里文德路3號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5645093,
-    "longitude": 119.5816677,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000029",
@@ -2439,7 +1889,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府林務公園管理所",
     "manager": "澎湖縣政府林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000029",
+    "name_zh": "觀音亭運動公園南女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市中興里介壽路運動公園",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "中興里",
+    "latitude": 23.56898281,
+    "longitude": 119.56279278,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "公園",
+    "has_diaper": false,
+    "administration": "澎湖縣政府林務公園管理所",
+    "manager": "澎湖縣政府林務公園管理所",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000370",
@@ -2461,73 +1933,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000107",
-    "name_zh": "南海碼頭候船室男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里新營路100號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.567122,
-    "longitude": 119.573642,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府車船管理處",
-    "manager": "澎湖縣政府車船管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000109",
-    "name_zh": "南海碼頭候船室無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里新營路100號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.567122,
-    "longitude": 119.573642,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "澎湖縣政府車船管理處",
-    "manager": "澎湖縣政府車船管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000107",
-    "name_zh": "南海碼頭候船室男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里新營路100號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.567122,
-    "longitude": 119.573642,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府車船管理處",
-    "manager": "澎湖縣政府車船管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000108",
@@ -2549,7 +1955,51 @@
     "has_diaper": false,
     "administration": "澎湖縣政府車船管理處",
     "manager": "澎湖縣政府車船管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000107",
+    "name_zh": "南海碼頭候船室男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市陽明里新營路100號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "陽明里",
+    "latitude": 23.567122,
+    "longitude": 119.573642,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府車船管理處",
+    "manager": "澎湖縣政府車船管理處",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000109",
+    "name_zh": "南海碼頭候船室無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市陽明里新營路100號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "陽明里",
+    "latitude": 23.567122,
+    "longitude": 119.573642,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "澎湖縣政府車船管理處",
+    "manager": "澎湖縣政府車船管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000368",
@@ -2571,7 +2021,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000368",
@@ -2593,29 +2043,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000368",
-    "name_zh": "文澳公有零售市場前棟無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里文德路3號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5651592,
-    "longitude": 119.5815409,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000028",
@@ -2637,7 +2065,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府林務公園管理所",
     "manager": "澎湖縣政府林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000028",
+    "name_zh": "觀音亭運動公園南男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市中興里介壽路運動公園",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "中興里",
+    "latitude": 23.56949417,
+    "longitude": 119.5631361,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "公園",
+    "has_diaper": false,
+    "administration": "澎湖縣政府林務公園管理所",
+    "manager": "澎湖縣政府林務公園管理所",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000367",
@@ -2659,7 +2109,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000367",
@@ -2681,29 +2131,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000367",
-    "name_zh": "文澳公有零售市場前棟女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里文德路3號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5652284,
-    "longitude": 119.5818213,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000366",
@@ -2725,29 +2153,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000366",
-    "name_zh": "文澳公有零售市場前棟男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里文德路3號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5652407,
-    "longitude": 119.5818608,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000031",
@@ -2769,29 +2175,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府林務公園管理所",
     "manager": "澎湖縣政府林務公園管理所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000031",
-    "name_zh": "觀音亭運動公園北女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市中興里介壽路運動公園",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "中興里",
-    "latitude": 23.569539,
-    "longitude": 119.5631943,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "公園",
-    "has_diaper": false,
-    "administration": "澎湖縣政府林務公園管理所",
-    "manager": "澎湖縣政府林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000030",
@@ -2813,7 +2197,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府林務公園管理所",
     "manager": "澎湖縣政府林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000032",
@@ -2835,7 +2219,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府林務公園管理所",
     "manager": "澎湖縣政府林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000556",
@@ -2857,7 +2241,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府工務處",
     "manager": "澎湖縣政府工務處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000557",
@@ -2879,7 +2263,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府工務處",
     "manager": "澎湖縣政府工務處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000555",
@@ -2901,29 +2285,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府工務處",
     "manager": "澎湖縣政府工務處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000410",
-    "name_zh": "澎湖海洋地質公園中心女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新明路71號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.566455,
-    "longitude": 119.579037,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府旅遊處",
-    "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000409",
@@ -2945,7 +2307,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000410",
+    "name_zh": "澎湖海洋地質公園中心女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市西文里新明路71號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "西文里",
+    "latitude": 23.566455,
+    "longitude": 119.579037,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "澎湖縣政府旅遊處",
+    "manager": "澎湖縣政府旅遊處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000553",
@@ -2967,7 +2351,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府工務處",
     "manager": "澎湖縣政府工務處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000552",
@@ -2989,7 +2373,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府工務處",
     "manager": "澎湖縣政府工務處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000554",
@@ -3011,7 +2395,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府工務處",
     "manager": "澎湖縣政府工務處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000408",
@@ -3033,7 +2417,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000405",
@@ -3055,29 +2439,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000405",
-    "name_zh": "生活博物館B1無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.56704553,
-    "longitude": 119.57934737,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000406",
@@ -3099,29 +2461,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000406",
-    "name_zh": "生活博物館二樓無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.56707503,
-    "longitude": 119.57940102,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000407",
@@ -3143,7 +2483,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000398",
@@ -3165,7 +2505,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000395",
@@ -3187,29 +2527,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000395",
-    "name_zh": "生活博物館B1女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.56707503,
-    "longitude": 119.5795083,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000401",
@@ -3231,29 +2549,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000401",
-    "name_zh": "生活博物館三樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5670947,
-    "longitude": 119.57944393,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000394",
@@ -3275,7 +2571,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000397",
@@ -3297,29 +2593,7 @@
     "has_diaper": true,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000397",
-    "name_zh": "生活博物館一樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5670947,
-    "longitude": 119.57946539,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": true,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000403",
@@ -3341,7 +2615,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000402",
@@ -3363,51 +2637,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000402",
-    "name_zh": "生活博物館四樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5670947,
-    "longitude": 119.57948685,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000403",
-    "name_zh": "生活博物館四樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5670947,
-    "longitude": 119.57948685,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000404",
@@ -3429,29 +2659,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000404",
-    "name_zh": "生活博物館一樓無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.56711437,
-    "longitude": 119.57944393,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000399",
@@ -3473,29 +2681,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000399",
-    "name_zh": "生活博物館二樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.56711437,
-    "longitude": 119.57946539,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000400",
@@ -3517,29 +2703,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000400",
-    "name_zh": "生活博物館三樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.56717337,
-    "longitude": 119.57946539,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000396",
@@ -3561,29 +2725,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局博物館科",
     "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000396",
-    "name_zh": "生活博物館一樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市西文里新生路327號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "西文里",
-    "latitude": 23.5671537,
-    "longitude": 119.57955122,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局博物館科",
-    "manager": "澎湖縣政府文化局博物館科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000091",
@@ -3605,7 +2747,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000085",
@@ -3627,7 +2769,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000084",
@@ -3649,7 +2791,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000089",
@@ -3671,7 +2813,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000088",
@@ -3693,29 +2835,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000083",
-    "name_zh": "澎湖縣政府第3棟辦公大樓1樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市中興里治平路32號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "中興里",
-    "latitude": 23.570476,
-    "longitude": 119.567231,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "民眾洽公場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府",
-    "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000082",
@@ -3737,29 +2857,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
-    "id": "X010000086",
-    "name_zh": "澎湖縣政府第3棟辦公大樓3樓男廁",
+    "id": "X010000083",
+    "name_zh": "澎湖縣政府第3棟辦公大樓1樓女廁",
     "name_en": "",
     "address_zh": "澎湖縣馬公市中興里治平路32號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
     "area_zh": "中興里",
-    "latitude": 23.570502,
-    "longitude": 119.567091,
+    "latitude": 23.570476,
+    "longitude": 119.567231,
     "grade": "excellent",
     "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
+    "type": "female",
+    "type_zh": "女廁所",
     "category": "other",
     "category_zh": "民眾洽公場所",
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000087",
@@ -3781,7 +2901,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000086",
+    "name_zh": "澎湖縣政府第3棟辦公大樓3樓男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市中興里治平路32號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "中興里",
+    "latitude": 23.570502,
+    "longitude": 119.567091,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "民眾洽公場所",
+    "has_diaper": false,
+    "administration": "澎湖縣政府",
+    "manager": "澎湖縣政府",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000303",
@@ -3803,7 +2945,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000303",
@@ -3825,29 +2967,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000303",
-    "name_zh": "北辰公有市場1F前女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里北辰街20號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.56965642,
-    "longitude": 119.57169771,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000090",
@@ -3869,7 +2989,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府",
     "manager": "澎湖縣政府",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000304",
@@ -3891,7 +3011,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000305",
@@ -3913,29 +3033,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000305",
-    "name_zh": "北辰公有市場1F後無障礙公廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里北辰街20號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57083156,
-    "longitude": 119.57087159,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "馬公市公所",
-    "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000306",
@@ -3957,7 +3055,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000306",
@@ -3979,7 +3077,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000551",
@@ -4001,51 +3099,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000464",
-    "name_zh": "澎湖遊客服務中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市光華里171號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "光華里",
-    "latitude": 23.5560719,
-    "longitude": 119.606921,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000465",
-    "name_zh": "澎湖遊客服務中心無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市光華里171號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "光華里",
-    "latitude": 23.5560719,
-    "longitude": 119.606921,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000463",
@@ -4067,7 +3121,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000464",
@@ -4089,7 +3143,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000465",
@@ -4111,7 +3165,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000023",
@@ -4133,29 +3187,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X050000023",
-    "name_zh": "天台山親子廁",
-    "name_en": "",
-    "address_zh": "澎湖縣望安鄉水垵村水垵",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "水垵村",
-    "latitude": 23.38104233,
-    "longitude": 119.49488997,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "family",
-    "type_zh": "親子廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000021",
@@ -4177,29 +3209,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X050000021",
-    "name_zh": "天台山女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣望安鄉水垵村水垵",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "水垵村",
-    "latitude": 23.38098325,
-    "longitude": 119.4949007,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000022",
@@ -4221,29 +3231,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X050000022",
-    "name_zh": "天台山男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣望安鄉水垵村水垵",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "水垵村",
-    "latitude": 23.38096355,
-    "longitude": 119.4949007,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000550",
@@ -4265,7 +3253,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000577",
@@ -4287,7 +3275,7 @@
     "has_diaper": true,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000579",
@@ -4309,7 +3297,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000584",
@@ -4331,7 +3319,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000586",
@@ -4353,29 +3341,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000576",
-    "name_zh": "馬公國小停車場B1西側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市光明里明遠路2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "光明里",
-    "latitude": 23.571981,
-    "longitude": 119.569868,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000575",
@@ -4397,7 +3363,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000580",
@@ -4419,51 +3385,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000581",
-    "name_zh": "馬公國小停車場B1東側無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市光明里明遠路2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "光明里",
-    "latitude": 23.571981,
-    "longitude": 119.569868,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000582",
-    "name_zh": "馬公國小停車場B2西側男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市光明里明遠路2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "光明里",
-    "latitude": 23.571981,
-    "longitude": 119.569868,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000578",
@@ -4485,7 +3407,7 @@
     "has_diaper": true,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000583",
@@ -4507,7 +3429,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000585",
@@ -4529,7 +3451,73 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000576",
+    "name_zh": "馬公國小停車場B1西側女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市光明里明遠路2號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "光明里",
+    "latitude": 23.571981,
+    "longitude": 119.569868,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000581",
+    "name_zh": "馬公國小停車場B1東側無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市光明里明遠路2號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "光明里",
+    "latitude": 23.571981,
+    "longitude": 119.569868,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000582",
+    "name_zh": "馬公國小停車場B2西側男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市光明里明遠路2號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "光明里",
+    "latitude": 23.571981,
+    "longitude": 119.569868,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000358",
@@ -4551,29 +3539,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000358",
-    "name_zh": "澎湖縣圖書館二樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路236-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57016286,
-    "longitude": 119.57794189,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000359",
@@ -4595,7 +3561,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000355",
@@ -4617,29 +3583,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000355",
-    "name_zh": "澎湖縣圖書館一樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路236-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.5702022,
-    "longitude": 119.5780009,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000360",
@@ -4661,29 +3605,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000360",
-    "name_zh": "澎湖縣圖書館二樓無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路236-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57024153,
-    "longitude": 119.57792044,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000357",
@@ -4705,7 +3627,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000356",
@@ -4727,29 +3649,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000356",
-    "name_zh": "澎湖縣圖書館一樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路236-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.5703202,
-    "longitude": 119.57796335,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000411",
@@ -4771,7 +3671,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000413",
@@ -4793,7 +3693,7 @@
     "has_diaper": true,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000412",
@@ -4815,7 +3715,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000414",
@@ -4837,7 +3737,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000548",
@@ -4859,7 +3759,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000549",
@@ -4881,7 +3781,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000415",
@@ -4903,7 +3803,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000307",
@@ -4925,7 +3825,7 @@
     "has_diaper": false,
     "administration": "統一超商揚光門市",
     "manager": "統一超商揚光門市",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000416",
@@ -4947,7 +3847,7 @@
     "has_diaper": true,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000361",
@@ -4969,51 +3869,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000361",
-    "name_zh": "澎湖縣立文化中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路230號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57132324,
-    "longitude": 119.57756639,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000361",
-    "name_zh": "澎湖縣立文化中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路230號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57132324,
-    "longitude": 119.57756639,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局",
-    "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000362",
@@ -5035,7 +3891,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局",
     "manager": "澎湖縣政府文化局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000353",
@@ -5057,29 +3913,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局展演科",
     "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000353",
-    "name_zh": "演藝廳三樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路230號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57140191,
-    "longitude": 119.57811356,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局展演科",
-    "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000349",
@@ -5101,7 +3935,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局展演科",
     "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000351",
@@ -5123,7 +3957,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局展演科",
     "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000352",
@@ -5145,29 +3979,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局展演科",
     "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000352",
-    "name_zh": "演藝廳二樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路230號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57153958,
-    "longitude": 119.5780921,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局展演科",
-    "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000354",
@@ -5189,29 +4001,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局展演科",
     "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000354",
-    "name_zh": "演藝廳三樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市陽明里中華路230號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "陽明里",
-    "latitude": 23.57157891,
-    "longitude": 119.57814574,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "澎湖縣政府文化局展演科",
-    "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000350",
@@ -5233,117 +4023,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府文化局展演科",
     "manager": "澎湖縣政府文化局展演科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000565",
-    "name_zh": "中興國小停車場B1西側男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "朝陽里",
-    "latitude": 23.570827,
-    "longitude": 119.581594,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000567",
-    "name_zh": "中興國小停車場B1西側無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "朝陽里",
-    "latitude": 23.570827,
-    "longitude": 119.581594,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000569",
-    "name_zh": "中興國小停車場B1東側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "朝陽里",
-    "latitude": 23.570827,
-    "longitude": 119.581594,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000571",
-    "name_zh": "中興國小停車場B2西側男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "朝陽里",
-    "latitude": 23.570827,
-    "longitude": 119.581594,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000573",
-    "name_zh": "中興國小停車場B2東側男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "朝陽里",
-    "latitude": 23.570827,
-    "longitude": 119.581594,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000568",
@@ -5365,7 +4045,117 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000569",
+    "name_zh": "中興國小停車場B1東側女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "朝陽里",
+    "latitude": 23.570827,
+    "longitude": 119.581594,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000571",
+    "name_zh": "中興國小停車場B2西側男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "朝陽里",
+    "latitude": 23.570827,
+    "longitude": 119.581594,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000573",
+    "name_zh": "中興國小停車場B2東側男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "朝陽里",
+    "latitude": 23.570827,
+    "longitude": 119.581594,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000565",
+    "name_zh": "中興國小停車場B1西側男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "朝陽里",
+    "latitude": 23.570827,
+    "longitude": 119.581594,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000567",
+    "name_zh": "中興國小停車場B1西側無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "朝陽里",
+    "latitude": 23.570827,
+    "longitude": 119.581594,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000570",
@@ -5387,29 +4177,7 @@
     "has_diaper": true,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X010000574",
-    "name_zh": "中興國小停車場B2東側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "朝陽里",
-    "latitude": 23.570827,
-    "longitude": 119.581594,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖縣政府建設處工商發展科",
-    "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000572",
@@ -5431,7 +4199,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X010000574",
+    "name_zh": "中興國小停車場B2東側女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣馬公市朝陽里光復路186號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "朝陽里",
+    "latitude": 23.570827,
+    "longitude": 119.581594,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖縣政府建設處工商發展科",
+    "manager": "澎湖縣政府建設處工商發展科",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000417",
@@ -5453,7 +4243,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000419",
@@ -5475,7 +4265,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000418",
@@ -5497,7 +4287,7 @@
     "has_diaper": false,
     "administration": "澎湖縣林務公園管理所",
     "manager": "澎湖縣林務公園管理所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000566",
@@ -5519,7 +4309,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府建設處工商發展科",
     "manager": "澎湖縣政府建設處工商發展科",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000060",
@@ -5541,7 +4331,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000062",
@@ -5563,7 +4353,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000061",
@@ -5585,7 +4375,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000481",
@@ -5607,7 +4397,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000480",
@@ -5629,7 +4419,7 @@
     "has_diaper": false,
     "administration": "馬公市公所",
     "manager": "馬公市公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000053",
@@ -5651,7 +4441,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府環境保護局",
     "manager": "澎湖縣政府環境保護局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000055",
@@ -5673,7 +4463,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府環境保護局",
     "manager": "澎湖縣政府環境保護局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000057",
@@ -5695,7 +4485,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000059",
@@ -5717,7 +4507,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000475",
@@ -5739,7 +4529,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000056",
@@ -5761,7 +4551,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府環境保護局",
     "manager": "澎湖縣政府環境保護局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000052",
@@ -5783,7 +4573,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府環境保護局",
     "manager": "澎湖縣政府環境保護局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000054",
@@ -5805,7 +4595,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府環境保護局",
     "manager": "澎湖縣政府環境保護局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000477",
@@ -5827,7 +4617,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000476",
@@ -5849,7 +4639,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000024",
@@ -5871,7 +4661,29 @@
     "has_diaper": false,
     "administration": "交通部民用航空局望安航空站",
     "manager": "交通部民用航空局望安航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X050000024",
+    "name_zh": "望安機場候機室男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣望安鄉中社村156號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "中社村",
+    "latitude": 23.36760426,
+    "longitude": 119.50181544,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "交通部民用航空局望安航空站",
+    "manager": "交通部民用航空局望安航空站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000025",
@@ -5893,7 +4705,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局望安航空站",
     "manager": "交通部民用航空局望安航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000026",
@@ -5915,7 +4727,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局望安航空站",
     "manager": "交通部民用航空局望安航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000007",
@@ -5937,7 +4749,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000008",
@@ -5959,7 +4771,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000009",
@@ -5981,7 +4793,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000010",
@@ -6003,7 +4815,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000072",
@@ -6025,29 +4837,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000072",
-    "name_zh": "西嶼西臺遊客中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉外垵村8811 鄰 1 之 15 號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "外垵村",
-    "latitude": 23.56503938,
-    "longitude": 119.4883883,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000058",
@@ -6069,7 +4859,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000014",
@@ -6091,7 +4881,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司望安站",
     "manager": "台灣中油公司望安站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000073",
@@ -6113,29 +4903,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000073",
-    "name_zh": "西嶼西臺遊客中心女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉外垵村8811 鄰 1 之 15 號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "外垵村",
-    "latitude": 23.56520656,
-    "longitude": 119.48812008,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000074",
@@ -6157,7 +4925,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000051",
@@ -6179,7 +4947,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府環境保護局",
     "manager": "澎湖縣政府環境保護局",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000015",
@@ -6201,29 +4969,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司望安站",
     "manager": "台灣中油公司望安站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X050000015",
-    "name_zh": "台灣中油望安加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣望安鄉東安村2之1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "東安村",
-    "latitude": 23.36284226,
-    "longitude": 119.50729251,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司望安站",
-    "manager": "台灣中油公司望安站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000588",
@@ -6245,7 +4991,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000016",
@@ -6267,29 +5013,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X050000016",
-    "name_zh": "潭門港旅客服務中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣望安鄉東安村2-13號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "東安村",
-    "latitude": 23.36217251,
-    "longitude": 119.50751781,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000018",
@@ -6311,7 +5035,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X050000018",
+    "name_zh": "潭門港旅客服務中心無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣望安鄉東安村2-13號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "東安村",
+    "latitude": 23.36215281,
+    "longitude": 119.50749636,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處",
+    "manager": "澎湖國家風景區管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000017",
@@ -6333,7 +5079,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X050000017",
+    "name_zh": "潭門港旅客服務中心女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣望安鄉東安村2-13號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "東安村",
+    "latitude": 23.36210357,
+    "longitude": 119.50745344,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處",
+    "manager": "澎湖國家風景區管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000589",
@@ -6355,7 +5123,7 @@
     "has_diaper": true,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000587",
@@ -6377,7 +5145,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000590",
@@ -6399,7 +5167,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "澎湖縣政府旅遊處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000087",
@@ -6421,29 +5189,7 @@
     "has_diaper": true,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000088",
-    "name_zh": "外垵三仙塔無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉外垵村三仙塔",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "外垵村",
-    "latitude": 23.564554,
-    "longitude": 119.483454,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "西嶼鄉公所",
-    "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000085",
@@ -6465,7 +5211,7 @@
     "has_diaper": true,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000086",
@@ -6487,7 +5233,29 @@
     "has_diaper": true,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X040000088",
+    "name_zh": "外垵三仙塔無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣西嶼鄉外垵村三仙塔",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "外垵村",
+    "latitude": 23.564554,
+    "longitude": 119.483454,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "西嶼鄉公所",
+    "manager": "西嶼鄉公所",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000075",
@@ -6509,51 +5277,7 @@
     "has_diaper": false,
     "administration": "台灣中油外垵加油站",
     "manager": "台灣中油外垵加油站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000075",
-    "name_zh": "台灣中油外垵加油站混合廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉外垵村89-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "外垵村",
-    "latitude": 23.564345,
-    "longitude": 119.4830972,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "混合廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油外垵加油站",
-    "manager": "台灣中油外垵加油站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000075",
-    "name_zh": "台灣中油外垵加油站混合廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉外垵村89-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "外垵村",
-    "latitude": 23.564345,
-    "longitude": 119.4830972,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "mixed",
-    "type_zh": "混合廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油外垵加油站",
-    "manager": "台灣中油外垵加油站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X010000538",
@@ -6575,7 +5299,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000073",
@@ -6597,7 +5321,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000087",
@@ -6619,7 +5343,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000070",
@@ -6641,7 +5365,29 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000070",
+    "name_zh": "澎湖機場一樓國際線候機室無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "隘門村",
+    "latitude": 23.56049102,
+    "longitude": 119.62938666,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "交通部民用航空局澎湖航空站",
+    "manager": "交通部民用航空局澎湖航空站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000071",
@@ -6663,7 +5409,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000072",
@@ -6685,7 +5431,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000069",
@@ -6707,7 +5453,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000066",
@@ -6729,7 +5475,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000065",
@@ -6751,7 +5497,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000090",
@@ -6773,7 +5519,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000068",
@@ -6795,7 +5541,29 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000068",
+    "name_zh": "澎湖機場一樓國際線候機室男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "隘門村",
+    "latitude": 23.56063362,
+    "longitude": 119.62943494,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "交通部民用航空局澎湖航空站",
+    "manager": "交通部民用航空局澎湖航空站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000088",
@@ -6817,7 +5585,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000088",
@@ -6839,29 +5607,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000088",
-    "name_zh": "澎湖機場一樓旅客入境室男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56001405,
-    "longitude": 119.63016987,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000085",
@@ -6883,7 +5629,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000079",
@@ -6905,7 +5651,29 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000079",
+    "name_zh": "澎湖機場二樓內候機室南側無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "隘門村",
+    "latitude": 23.55995504,
+    "longitude": 119.63027716,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "交通部民用航空局澎湖航空站",
+    "manager": "交通部民用航空局澎湖航空站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000064",
@@ -6927,7 +5695,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000064",
@@ -6949,29 +5717,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000064",
-    "name_zh": "澎湖機場一樓外候機室南側無障礙廁所",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56067296,
-    "longitude": 119.62947249,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000086",
@@ -6993,7 +5739,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000083",
@@ -7015,7 +5761,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000084",
@@ -7037,7 +5783,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000082",
@@ -7059,51 +5805,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000082",
-    "name_zh": "澎湖機場二樓內候機室北側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56013206,
-    "longitude": 119.63021278,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000082",
-    "name_zh": "澎湖機場二樓內候機室北側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56013206,
-    "longitude": 119.63021278,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000078",
@@ -7125,7 +5827,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000078",
@@ -7147,29 +5849,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000078",
-    "name_zh": "澎湖機場二樓內候機室南側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56013698,
-    "longitude": 119.63023424,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000089",
@@ -7191,51 +5871,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000089",
-    "name_zh": "澎湖機場一樓旅客入境室女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.5601714,
-    "longitude": 119.63021278,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000089",
-    "name_zh": "澎湖機場一樓旅客入境室女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.5601714,
-    "longitude": 119.63021278,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000081",
@@ -7257,7 +5893,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000081",
@@ -7279,29 +5915,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000081",
-    "name_zh": "澎湖機場二樓內候機室北側男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.5601714,
-    "longitude": 119.6302557,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000063",
@@ -7323,7 +5937,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000067",
@@ -7345,7 +5959,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000067",
@@ -7367,29 +5981,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000067",
-    "name_zh": "澎湖機場一樓外候機室北側女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56087457,
-    "longitude": 119.62952077,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000062",
@@ -7411,7 +6003,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000062",
@@ -7433,29 +6025,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000062",
-    "name_zh": "澎湖機場一樓外候機室南側男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "隘門村",
-    "latitude": 23.56093849,
-    "longitude": 119.62966561,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局澎湖航空站",
-    "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000061",
@@ -7477,7 +6047,29 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000061",
+    "name_zh": "澎湖機場地下室女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉隘門村126-5號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "隘門村",
+    "latitude": 23.56097783,
+    "longitude": 119.6296978,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": true,
+    "administration": "交通部民用航空局澎湖航空站",
+    "manager": "交通部民用航空局澎湖航空站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000076",
@@ -7499,7 +6091,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000077",
@@ -7521,7 +6113,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000080",
@@ -7543,7 +6135,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000075",
@@ -7565,7 +6157,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000074",
@@ -7587,7 +6179,7 @@
     "has_diaper": true,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000060",
@@ -7609,7 +6201,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局澎湖航空站",
     "manager": "交通部民用航空局澎湖航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000055",
@@ -7631,7 +6223,7 @@
     "has_diaper": false,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000013",
@@ -7653,7 +6245,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000011",
@@ -7675,7 +6267,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X050000012",
@@ -7697,7 +6289,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000056",
@@ -7719,7 +6311,7 @@
     "has_diaper": true,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000054",
@@ -7741,7 +6333,7 @@
     "has_diaper": false,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000141",
@@ -7763,7 +6355,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000140",
@@ -7785,7 +6377,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000142",
@@ -7807,7 +6399,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000113",
@@ -7829,7 +6421,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000113",
@@ -7851,7 +6443,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000114",
@@ -7873,7 +6465,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000114",
@@ -7895,7 +6487,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000112",
@@ -7917,7 +6509,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000116",
@@ -7939,29 +6531,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000116",
-    "name_zh": "林投公園女廁(北側)",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉林投村1-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "林投村",
-    "latitude": 23.5594251,
-    "longitude": 119.6426652,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "公園",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000117",
@@ -7983,29 +6553,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000117",
-    "name_zh": "林投公園無障礙廁(北側)",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉林投村1-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "林投村",
-    "latitude": 23.5594452,
-    "longitude": 119.6426809,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "公園",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000115",
@@ -8027,7 +6575,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000084",
@@ -8049,7 +6597,7 @@
     "has_diaper": false,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000042",
@@ -8071,7 +6619,7 @@
     "has_diaper": false,
     "administration": "湖西鄉公所",
     "manager": "潭邊社區發展協會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000024",
@@ -8093,7 +6641,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000023",
@@ -8115,7 +6663,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000022",
@@ -8137,7 +6685,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000083",
@@ -8159,7 +6707,7 @@
     "has_diaper": false,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000081",
@@ -8181,7 +6729,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000082",
@@ -8203,7 +6751,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000079",
@@ -8225,7 +6773,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000080",
@@ -8247,7 +6795,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000030",
@@ -8269,7 +6817,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司池東站",
     "manager": "台灣中油公司池東站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000029",
@@ -8291,51 +6839,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司池東站",
     "manager": "台灣中油公司池東站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000029",
-    "name_zh": "台灣中油池東加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉池東村小池角2之1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "池東村",
-    "latitude": 23.60390792,
-    "longitude": 119.51120853,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司池東站",
-    "manager": "台灣中油公司池東站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000029",
-    "name_zh": "台灣中油池東加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉池東村小池角2之1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "池東村",
-    "latitude": 23.60390792,
-    "longitude": 119.51120853,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司池東站",
-    "manager": "台灣中油公司池東站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000126",
@@ -8357,7 +6861,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "龍門社區發展協會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000021",
@@ -8379,7 +6883,7 @@
     "has_diaper": false,
     "administration": "治安宮管理委員會",
     "manager": "治安宮管理委員會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000025",
@@ -8401,29 +6905,7 @@
     "has_diaper": false,
     "administration": "湖西鄉公所",
     "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000025",
-    "name_zh": "湖西鄉公所男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村43-11號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58420469,
-    "longitude": 119.6524483,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "民眾洽公場所",
-    "has_diaper": false,
-    "administration": "湖西鄉公所",
-    "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000027",
@@ -8445,51 +6927,7 @@
     "has_diaper": false,
     "administration": "湖西鄉公所",
     "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000027",
-    "name_zh": "湖西鄉公所無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村43-11號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58416045,
-    "longitude": 119.65250731,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "民眾洽公場所",
-    "has_diaper": false,
-    "administration": "湖西鄉公所",
-    "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000027",
-    "name_zh": "湖西鄉公所無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村43-11號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58416045,
-    "longitude": 119.65250731,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "民眾洽公場所",
-    "has_diaper": false,
-    "administration": "湖西鄉公所",
-    "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000026",
@@ -8511,7 +6949,7 @@
     "has_diaper": false,
     "administration": "湖西鄉公所",
     "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000002",
@@ -8533,51 +6971,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司湖西站",
     "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000002",
-    "name_zh": "台灣中油湖西加油站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村77號之15",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58416536,
-    "longitude": 119.65524316,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司湖西站",
-    "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000002",
-    "name_zh": "台灣中油湖西加油站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村77號之15",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58416536,
-    "longitude": 119.65524316,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司湖西站",
-    "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000001",
@@ -8599,51 +6993,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司湖西站",
     "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000001",
-    "name_zh": "台灣中油湖西加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村湖西77號之15",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58420469,
-    "longitude": 119.65523243,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司湖西站",
-    "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000001",
-    "name_zh": "台灣中油湖西加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉湖西村湖西77號之15",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "湖西村",
-    "latitude": 23.58420469,
-    "longitude": 119.65523243,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司湖西站",
-    "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000003",
@@ -8665,51 +7015,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司湖西站",
     "manager": "台灣中油公司湖西站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000129",
-    "name_zh": "龍門社區公廁男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉龍門村龍門99-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "龍門村",
-    "latitude": 23.56539,
-    "longitude": 119.675994,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "湖西鄉公所",
-    "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000131",
-    "name_zh": "龍門社區公廁無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉龍門村龍門99-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "龍門村",
-    "latitude": 23.56539,
-    "longitude": 119.675994,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "湖西鄉公所",
-    "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000130",
@@ -8731,29 +7037,51 @@
     "has_diaper": false,
     "administration": "湖西鄉公所",
     "manager": "湖西鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
-    "id": "X020000128",
-    "name_zh": "龍門閉鎖陣地無障礙廁",
+    "id": "X020000131",
+    "name_zh": "龍門社區公廁無障礙廁",
     "name_en": "",
-    "address_zh": "澎湖縣湖西鄉龍門村龍門",
+    "address_zh": "澎湖縣湖西鄉龍門村龍門99-1號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
     "area_zh": "龍門村",
     "latitude": 23.56539,
     "longitude": 119.675994,
-    "grade": "excellent",
-    "grade_zh": "特優級",
+    "grade": "good",
+    "grade_zh": "優等級",
     "type": "accessible",
     "type_zh": "無障礙廁所",
     "category": "other",
-    "category_zh": "觀光地區及風景區",
+    "category_zh": "社福機構、集會場所",
     "has_diaper": false,
-    "administration": "澎湖縣政府旅遊處",
-    "manager": "龍門社區發展協會",
-    "last_updated": "2026-11-15"
+    "administration": "湖西鄉公所",
+    "manager": "湖西鄉公所",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000129",
+    "name_zh": "龍門社區公廁男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉龍門村龍門99-1號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "龍門村",
+    "latitude": 23.56539,
+    "longitude": 119.675994,
+    "grade": "good",
+    "grade_zh": "優等級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "社福機構、集會場所",
+    "has_diaper": false,
+    "administration": "湖西鄉公所",
+    "manager": "湖西鄉公所",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000127",
@@ -8775,7 +7103,29 @@
     "has_diaper": false,
     "administration": "澎湖縣政府旅遊處",
     "manager": "龍門社區發展協會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000128",
+    "name_zh": "龍門閉鎖陣地無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉龍門村龍門",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "龍門村",
+    "latitude": 23.56539,
+    "longitude": 119.675994,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖縣政府旅遊處",
+    "manager": "龍門社區發展協會",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000002",
@@ -8797,7 +7147,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000003",
@@ -8819,7 +7169,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000001",
@@ -8841,29 +7191,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X020000124",
-    "name_zh": "龍門後灣濱海公園女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣湖西鄉龍門村龍門濱海園區",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "龍門村",
-    "latitude": 23.5653445,
-    "longitude": 119.6822664,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "公園",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000123",
@@ -8885,7 +7213,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X020000124",
+    "name_zh": "龍門後灣濱海公園女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣湖西鄉龍門村龍門濱海園區",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "龍門村",
+    "latitude": 23.5653445,
+    "longitude": 119.6822664,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "公園",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處",
+    "manager": "澎湖國家風景區管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000125",
@@ -8907,7 +7257,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000018",
@@ -8929,29 +7279,7 @@
     "has_diaper": false,
     "administration": "大義宮管委會",
     "manager": "大義宮管委會",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000018",
-    "name_zh": "大義宮女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉竹灣村76號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "竹灣村",
-    "latitude": 23.6329427,
-    "longitude": 119.5214023,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "宗教禮儀場所",
-    "has_diaper": false,
-    "administration": "大義宮管委會",
-    "manager": "大義宮管委會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000019",
@@ -8973,7 +7301,7 @@
     "has_diaper": false,
     "administration": "大義宮管委會",
     "manager": "大義宮管委會",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000001",
@@ -8995,7 +7323,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000133",
@@ -9017,7 +7345,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000132",
@@ -9039,7 +7367,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000033",
@@ -9061,7 +7389,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000002",
@@ -9083,7 +7411,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000031",
@@ -9105,7 +7433,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X020000032",
@@ -9127,7 +7455,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000011",
@@ -9149,7 +7477,7 @@
     "has_diaper": false,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000010",
@@ -9171,7 +7499,7 @@
     "has_diaper": false,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000012",
@@ -9193,7 +7521,7 @@
     "has_diaper": true,
     "administration": "西嶼鄉公所",
     "manager": "西嶼鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000022",
@@ -9215,29 +7543,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000022",
-    "name_zh": "港子社區活動中心女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉港子村54-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "港子村",
-    "latitude": 23.64900576,
-    "longitude": 119.59961414,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "白沙鄉公所",
-    "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000019",
@@ -9259,7 +7565,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府社會處",
     "manager": "澎湖縣政府社會處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000018",
@@ -9281,7 +7587,7 @@
     "has_diaper": false,
     "administration": "澎湖縣政府社會處",
     "manager": "澎湖縣政府社會處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000021",
@@ -9303,7 +7609,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000021",
@@ -9325,7 +7631,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000086",
@@ -9347,7 +7653,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000086",
@@ -9369,7 +7675,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000085",
@@ -9391,29 +7697,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000085",
-    "name_zh": "通樑社區男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉通梁村通樑39-5號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "通梁村",
-    "latitude": 23.65617006,
-    "longitude": 119.55755711,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "社福機構、集會場所",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000084",
@@ -9435,7 +7719,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000084",
@@ -9457,7 +7741,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000007",
@@ -9479,29 +7763,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X040000007",
-    "name_zh": "小門地質探索館女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣西嶼鄉小門村11-12號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "小門村",
-    "latitude": 23.6539846,
-    "longitude": 119.5173948,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000008",
@@ -9523,7 +7785,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X040000008",
+    "name_zh": "小門地質探索館男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣西嶼鄉小門村11-12號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "小門村",
+    "latitude": 23.6539902,
+    "longitude": 119.5173751,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "文化育樂活動場所",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處",
+    "manager": "澎湖國家風景區管理處",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000009",
@@ -9545,7 +7829,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000015",
@@ -9567,7 +7851,7 @@
     "has_diaper": false,
     "administration": "西嶼社會福利服務中心",
     "manager": "西嶼社會福利服務中心",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000013",
@@ -9589,7 +7873,7 @@
     "has_diaper": false,
     "administration": "西嶼社會福利服務中心",
     "manager": "西嶼社會福利服務中心",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X040000014",
@@ -9611,7 +7895,7 @@
     "has_diaper": false,
     "administration": "西嶼社會福利服務中心",
     "manager": "西嶼社會福利服務中心",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000033",
@@ -9633,95 +7917,7 @@
     "has_diaper": false,
     "administration": "澎湖水族館",
     "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000035",
-    "name_zh": "澎湖水族館外無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉岐頭村58號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "岐頭村",
-    "latitude": 23.650001,
-    "longitude": 119.604305,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖水族館",
-    "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000029",
-    "name_zh": "澎湖水族館一樓無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉岐頭村58號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "岐頭村",
-    "latitude": 23.650001,
-    "longitude": 119.604305,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖水族館",
-    "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000031",
-    "name_zh": "澎湖水族館二樓女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉岐頭村58號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "岐頭村",
-    "latitude": 23.650001,
-    "longitude": 119.604305,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": true,
-    "administration": "澎湖水族館",
-    "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000027",
-    "name_zh": "澎湖水族館一樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉岐頭村58號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "岐頭村",
-    "latitude": 23.650001,
-    "longitude": 119.604305,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖水族館",
-    "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000034",
@@ -9743,7 +7939,7 @@
     "has_diaper": true,
     "administration": "澎湖水族館",
     "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000028",
@@ -9765,7 +7961,7 @@
     "has_diaper": false,
     "administration": "澎湖水族館",
     "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000030",
@@ -9787,7 +7983,7 @@
     "has_diaper": false,
     "administration": "澎湖水族館",
     "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000032",
@@ -9809,7 +8005,95 @@
     "has_diaper": false,
     "administration": "澎湖水族館",
     "manager": "澎湖水族館",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000035",
+    "name_zh": "澎湖水族館外無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉岐頭村58號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "岐頭村",
+    "latitude": 23.650001,
+    "longitude": 119.604305,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖水族館",
+    "manager": "澎湖水族館",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000029",
+    "name_zh": "澎湖水族館一樓無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉岐頭村58號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "岐頭村",
+    "latitude": 23.650001,
+    "longitude": 119.604305,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖水族館",
+    "manager": "澎湖水族館",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000031",
+    "name_zh": "澎湖水族館二樓女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉岐頭村58號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "岐頭村",
+    "latitude": 23.650001,
+    "longitude": 119.604305,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": true,
+    "administration": "澎湖水族館",
+    "manager": "澎湖水族館",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000027",
+    "name_zh": "澎湖水族館一樓男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉岐頭村58號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "岐頭村",
+    "latitude": 23.650001,
+    "longitude": 119.604305,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖水族館",
+    "manager": "澎湖水族館",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000079",
@@ -9831,29 +8115,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000079",
-    "name_zh": "跨海大橋橋頭公廁男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉通梁村橋頭",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "通梁村",
-    "latitude": 23.65830747,
-    "longitude": 119.55447257,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處北海管理站",
-    "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000080",
@@ -9875,29 +8137,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000080",
-    "name_zh": "跨海大橋橋頭無障礙廁所",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉通梁村橋頭",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "通梁村",
-    "latitude": 23.65833204,
-    "longitude": 119.55452621,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處北海管理站",
-    "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000078",
@@ -9919,7 +8159,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000078",
+    "name_zh": "跨海大橋橋頭公廁女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉通梁村橋頭",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "通梁村",
+    "latitude": 23.65836644,
+    "longitude": 119.55455303,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "觀光地區及風景區",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處北海管理站",
+    "manager": "澎湖國家風景區管理處北海管理站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000036",
@@ -9941,7 +8203,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000037",
@@ -9963,7 +8225,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000038",
@@ -9985,7 +8247,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000083",
@@ -10007,7 +8269,7 @@
     "has_diaper": false,
     "administration": "台灣中油通樑加油站",
     "manager": "台灣中油通樑加油站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000081",
@@ -10029,7 +8291,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司通梁站",
     "manager": "台灣中油公司通梁站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000081",
@@ -10051,29 +8313,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司通梁站",
     "manager": "台灣中油公司通梁站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000081",
-    "name_zh": "台灣中油通梁加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉通梁村25-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "通梁村",
-    "latitude": 23.6595384,
-    "longitude": 119.5629513,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司通梁站",
-    "manager": "台灣中油公司通梁站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000082",
@@ -10095,51 +8335,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司通梁站",
     "manager": "台灣中油公司通梁站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000082",
-    "name_zh": "台灣中油通梁加油站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉通梁村25-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "通梁村",
-    "latitude": 23.6596453,
-    "longitude": 119.5630114,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司通梁站",
-    "manager": "台灣中油公司通梁站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000082",
-    "name_zh": "台灣中油通梁加油站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉通梁村25-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "通梁村",
-    "latitude": 23.6596453,
-    "longitude": 119.5630114,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司通梁站",
-    "manager": "台灣中油公司通梁站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000077",
@@ -10161,7 +8357,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000076",
@@ -10183,7 +8379,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000039",
@@ -10205,7 +8401,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000040",
@@ -10227,7 +8423,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000074",
@@ -10249,29 +8445,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000074",
-    "name_zh": "後寮社區公廁男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉後寮村後寮92-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "後寮村",
-    "latitude": 23.6670829,
-    "longitude": 119.57489,
-    "grade": "good",
-    "grade_zh": "優等級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "其他",
-    "has_diaper": false,
-    "administration": "白沙鄉公所",
-    "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000075",
@@ -10293,29 +8467,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000075",
-    "name_zh": "後寮社區公廁女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉後寮村後寮92-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "後寮村",
-    "latitude": 23.66710737,
-    "longitude": 119.5750773,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "其他",
-    "has_diaper": false,
-    "administration": "白沙鄉公所",
-    "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000065",
@@ -10337,7 +8489,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000065",
+    "name_zh": "後寮遊客服務中心女廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉後寮村104-18號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "後寮村",
+    "latitude": 23.6711089,
+    "longitude": 119.5707993,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "female",
+    "type_zh": "女廁所",
+    "category": "other",
+    "category_zh": "交通",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處北海管理站",
+    "manager": "澎湖國家風景區管理處北海管理站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000056",
@@ -10359,29 +8533,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000056",
-    "name_zh": "白沙鄉立圖書館一樓男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉赤崁村368號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "赤崁村",
-    "latitude": 23.66632617,
-    "longitude": 119.59848225,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "白沙鄉公所",
-    "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000067",
@@ -10403,29 +8555,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000067",
-    "name_zh": "後寮遊客服務中心無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉後寮村104-18號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "後寮村",
-    "latitude": 23.6711383,
-    "longitude": 119.5708339,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處北海管理站",
-    "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000066",
@@ -10447,29 +8577,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000066",
-    "name_zh": "後寮遊客服務中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉後寮村104-18號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "後寮村",
-    "latitude": 23.6711332,
-    "longitude": 119.5708937,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處北海管理站",
-    "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000057",
@@ -10491,7 +8599,7 @@
     "has_diaper": true,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000060",
@@ -10513,7 +8621,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000042",
@@ -10535,7 +8643,7 @@
     "has_diaper": false,
     "administration": "台灣中油赤崁漁船加油站",
     "manager": "台灣中油赤崁漁船加油站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000043",
@@ -10557,7 +8665,51 @@
     "has_diaper": false,
     "administration": "台灣中油赤崁漁船加油站",
     "manager": "台灣中油赤崁漁船加油站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000042",
+    "name_zh": "赤崁漁港加油站混合廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉赤崁村37號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "赤崁村",
+    "latitude": 23.66687154,
+    "longitude": 119.60268259,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "台灣中油赤崁漁船加油站",
+    "manager": "台灣中油赤崁漁船加油站",
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000043",
+    "name_zh": "赤崁漁港加油站無障礙廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉赤崁村37號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "赤崁村",
+    "latitude": 23.66687154,
+    "longitude": 119.60268259,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
+    "category": "commercial",
+    "category_zh": "商業營業場所",
+    "has_diaper": false,
+    "administration": "台灣中油赤崁漁船加油站",
+    "manager": "台灣中油赤崁漁船加油站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000061",
@@ -10579,7 +8731,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000059",
@@ -10601,7 +8753,7 @@
     "has_diaper": false,
     "administration": "白沙鄉公所",
     "manager": "白沙鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000087",
@@ -10623,7 +8775,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000087",
@@ -10645,7 +8797,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000096",
@@ -10667,7 +8819,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000095",
@@ -10689,7 +8841,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000001",
@@ -10711,7 +8863,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000003",
@@ -10733,7 +8885,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000002",
@@ -10755,29 +8907,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000002",
-    "name_zh": "雙心石滬女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉東湖村頂隙20號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "東湖村",
-    "latitude": 23.2192855,
-    "longitude": 119.4461516,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000088",
@@ -10799,29 +8929,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000088",
-    "name_zh": "吉貝遊客服務中心女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉吉貝村182-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "吉貝村",
-    "latitude": 23.738559,
-    "longitude": 119.61247,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處北海管理站",
-    "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000089",
@@ -10843,29 +8951,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X030000089",
-    "name_zh": "吉貝遊客服務中心男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣白沙鄉吉貝村182-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "吉貝村",
-    "latitude": 23.738558,
-    "longitude": 119.612555,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處北海管理站",
-    "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000090",
@@ -10887,29 +8973,29 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
-    "id": "X030000093",
-    "name_zh": "吉貝社區男廁",
+    "id": "X030000090",
+    "name_zh": "吉貝遊客服務中心無障礙廁",
     "name_en": "",
-    "address_zh": "澎湖縣白沙鄉吉貝村78-9號",
+    "address_zh": "澎湖縣白沙鄉吉貝村182-2號",
     "address_en": "",
     "county_zh": "澎湖縣",
     "county_en": "Penghu",
     "area_zh": "吉貝村",
-    "latitude": 23.7408178,
-    "longitude": 119.613157,
+    "latitude": 23.738588,
+    "longitude": 119.612922,
     "grade": "excellent",
     "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
+    "type": "accessible",
+    "type_zh": "無障礙廁所",
     "category": "other",
-    "category_zh": "其他",
-    "has_diaper": false,
+    "category_zh": "交通",
+    "has_diaper": true,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000094",
@@ -10931,7 +9017,29 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
+  },
+  {
+    "id": "X030000093",
+    "name_zh": "吉貝社區男廁",
+    "name_en": "",
+    "address_zh": "澎湖縣白沙鄉吉貝村78-9號",
+    "address_en": "",
+    "county_zh": "澎湖縣",
+    "county_en": "Penghu",
+    "area_zh": "吉貝村",
+    "latitude": 23.7408178,
+    "longitude": 119.613157,
+    "grade": "excellent",
+    "grade_zh": "特優級",
+    "type": "male",
+    "type_zh": "男廁所",
+    "category": "other",
+    "category_zh": "其他",
+    "has_diaper": false,
+    "administration": "澎湖國家風景區管理處北海管理站",
+    "manager": "澎湖國家風景區管理處北海管理站",
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000116",
@@ -10953,7 +9061,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區管理處北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000115",
@@ -10975,7 +9083,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區北海管理站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X030000114",
@@ -10997,7 +9105,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處北海管理站",
     "manager": "澎湖國家風景區北海管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000008",
@@ -11019,7 +9127,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局七美航空站",
     "manager": "交通部民用航空局七美航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000009",
@@ -11041,7 +9149,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局七美航空站",
     "manager": "交通部民用航空局七美航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000007",
@@ -11063,29 +9171,7 @@
     "has_diaper": false,
     "administration": "交通部民用航空局七美航空站",
     "manager": "交通部民用航空局七美航空站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000007",
-    "name_zh": "七美機場候機室男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉平和村頂茄埕55號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "平和村",
-    "latitude": 23.2116004,
-    "longitude": 119.4177994,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "交通部民用航空局七美航空站",
-    "manager": "交通部民用航空局七美航空站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000032",
@@ -11107,7 +9193,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000030",
@@ -11129,7 +9215,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000031",
@@ -11151,29 +9237,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000031",
-    "name_zh": "七美鄉立圖書館男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉中和村3-1號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "中和村",
-    "latitude": 23.2047006,
-    "longitude": 119.4299926,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "文化育樂活動場所",
-    "has_diaper": false,
-    "administration": "七美鄉公所",
-    "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000004",
@@ -11195,7 +9259,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000006",
@@ -11217,7 +9281,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000005",
@@ -11239,7 +9303,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000012",
@@ -11261,51 +9325,7 @@
     "has_diaper": false,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000012",
-    "name_zh": "七美旅客服務中心無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬59號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.1963494,
-    "longitude": 119.4210158,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000012",
-    "name_zh": "七美旅客服務中心無障礙廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬59號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.1963494,
-    "longitude": 119.4210158,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "accessible",
-    "type_zh": "無障礙廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": false,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000016",
@@ -11327,51 +9347,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司七美站",
     "manager": "台灣中油公司七美站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000016",
-    "name_zh": "台灣中油七美加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬1-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.1948267,
-    "longitude": 119.4221713,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司七美站",
-    "manager": "台灣中油公司七美站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000016",
-    "name_zh": "台灣中油七美加油站女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬1-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.1948267,
-    "longitude": 119.4221713,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司七美站",
-    "manager": "台灣中油公司七美站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000017",
@@ -11393,7 +9369,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司七美站",
     "manager": "台灣中油公司七美站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000017",
@@ -11415,29 +9391,7 @@
     "has_diaper": false,
     "administration": "台灣中油公司七美站",
     "manager": "台灣中油公司七美站",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000017",
-    "name_zh": "台灣中油七美加油站男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬1-2號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.1947935,
-    "longitude": 119.422182,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "commercial",
-    "category_zh": "商業營業場所",
-    "has_diaper": false,
-    "administration": "台灣中油公司七美站",
-    "manager": "台灣中油公司七美站",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000011",
@@ -11459,51 +9413,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000011",
-    "name_zh": "七美旅客服務中心女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬59號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.195792,
-    "longitude": 119.4191032,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000011",
-    "name_zh": "七美旅客服務中心女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村南滬59號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.195792,
-    "longitude": 119.4191032,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "交通",
-    "has_diaper": true,
-    "administration": "澎湖國家風景區管理處",
-    "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000010",
@@ -11525,7 +9435,7 @@
     "has_diaper": true,
     "administration": "澎湖國家風景區管理處",
     "manager": "澎湖國家風景區管理處",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000013",
@@ -11547,29 +9457,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000013",
-    "name_zh": "七美人塚男廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村1鄰1-4號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.1922967,
-    "longitude": 119.4263528,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "male",
-    "type_zh": "男廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "七美鄉公所",
-    "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000014",
@@ -11591,7 +9479,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000014",
@@ -11613,29 +9501,7 @@
     "has_diaper": false,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
-  },
-  {
-    "id": "X060000014",
-    "name_zh": "七美人塚女廁",
-    "name_en": "",
-    "address_zh": "澎湖縣七美鄉南港村1鄰1-4號",
-    "address_en": "",
-    "county_zh": "澎湖縣",
-    "county_en": "Penghu",
-    "area_zh": "南港村",
-    "latitude": 23.192258,
-    "longitude": 119.4263813,
-    "grade": "excellent",
-    "grade_zh": "特優級",
-    "type": "female",
-    "type_zh": "女廁所",
-    "category": "other",
-    "category_zh": "觀光地區及風景區",
-    "has_diaper": false,
-    "administration": "七美鄉公所",
-    "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   },
   {
     "id": "X060000015",
@@ -11657,6 +9523,6 @@
     "has_diaper": true,
     "administration": "七美鄉公所",
     "manager": "七美鄉公所",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-22"
   }
 ]
